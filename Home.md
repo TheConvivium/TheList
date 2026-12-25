@@ -83,7 +83,7 @@ In chronological order.
 ### [Aristotle](https://en.wikipedia.org/wiki/Aristotle) (384 BC - 322 BC)
 
 - [x] ["Politics"](https://en.wikipedia.org/wiki/Politics_%28Aristotle%29)
-- [x] ["Ethics"](https://en.wikipedia.org/wiki/Nicomachean_Ethics)
+- [x] ["Nicomachean Ethics"](https://en.wikipedia.org/wiki/Nicomachean_Ethics)
 - [ ] ["Metaphysics"](https://en.wikipedia.org/wiki/Metaphysics_%28Aristotle%29)
 - [ ] ["Categories"](https://en.wikipedia.org/wiki/Categories_%28Aristotle%29)
 - [ ] ["De Interpretatione"](https://en.wikipedia.org/wiki/On_Interpretation)
