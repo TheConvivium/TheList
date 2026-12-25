@@ -136,25 +136,31 @@ In chronological order.
 
 ### [Saint Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas) (c. 1225 - 1274)
 
-- [ ] "Treatise on God"
-- [ ] "Treatise on the Trinity"
-- [ ] "Treatise on the Creation"
-- [ ] "Treatise on the Angels"
-- [ ] "Treatise of the Work of the Six Days"
-- [ ] "Treatise on Man"
-- [ ] "Treatise on the Divine Government"
-- [ ] "Treatise on the Last End"
-- [ ] "Treatise on Human Acts"
-- [ ] "Treatise on Habits"
-- [ ] ["Treatise on Law"](https://en.wikipedia.org/wiki/Treatise_on_Law)
-- [ ] "Treatise on Grace"
-- [ ] "Treatise on Faith, Hope and Charity"
-- [ ] "Treatise on Active and Contemplative"
-- [ ] "Treatise on the States of Life"
-- [ ] "Treatise on the Incarnation"
-- [ ] "Treatise on the Sacraments"
-- [ ] "Treatise on the Resurrection"
-- [ ] "Treatise on the Last Things"
+- [ ] ["Summa Theologica"](https://en.wikipedia.org/wiki/Summa_Theologica)
+  + [ ] Part I (Prima Pars)
+    - [ ] "Treatise on God" (qq. 1-26)
+    - [ ] "Treatise on the Trinity" (qq. 27-43)
+    - [ ] "Treatise on the Creation" (qq. 44-49)
+    - [ ] "Treatise on the Angels" (qq. 50-64)
+    - [ ] "Treatise on the Work of the Six Days" (qq. 65-74)
+    - [ ] "Treatise on Man" (qq. 75-102)
+    - [ ] "Treatise on the Divine Government" (qq. 103-119)
+  + [ ] Part I-II (Prima Secundae)
+    - [ ] "Treatise on the Last End" (qq. 1-5)
+    - [ ] "Treatise on Human Acts" (qq. 6-48)
+    - [ ] "Treatise on Habits" (qq. 49-89)
+    - [ ] ["Treatise on Law"](https://en.wikipedia.org/wiki/Treatise_on_Law) (qq. 90-108)
+    - [ ] "Treatise on Grace" (qq. 109-114)
+  + [ ] Part II-II (Secunda Secundae)
+    - [ ] "Treatise on Faith, Hope and Charity" (qq. 1-46)
+    - [ ] "Treatise on Active and Contemplative Life" (qq. 179-182)
+    - [ ] "Treatise on the States of Life" (qq. 183-189)
+  + [ ] Part III (Tertia Pars)
+    - [ ] "Treatise on the Incarnation" (qq. 1-26)
+    - [ ] "Treatise on the Sacraments" (qq. 60-65)
+  + [ ] Supplement to Part III (Supplementum)
+    - [ ] "Treatise on the Resurrection" (qq. 69-86)
+    - [ ] "Treatise on the Last Things" (qq. 87-99)
 
 ### [Dante Alighieri](https://en.wikipedia.org/wiki/Dante_Alighieri) (1265 - 1321)
 
