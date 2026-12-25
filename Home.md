@@ -6,7 +6,7 @@ of the mathematical and scientific texts excluded and the addition of
 [Mortimer J. Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)'s book.
 
 **Optional**:
-[How to Read A Book](https://en.wikipedia.org/wiki/How_to_Read_a_Book),
+["How to Read A Book"](https://en.wikipedia.org/wiki/How_to_Read_a_Book),
 [Mortimer Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)
 
 By Author
@@ -22,7 +22,7 @@ In chronological order.
 ### [Aeschylus](https://en.wikipedia.org/wiki/Aeschylus) (c. 525/524 BC - c. 456/455 BC)
 
 - [x] ["Prometheus Bound"](https://en.wikipedia.org/wiki/Prometheus_Bound)
-- [x] [The Oresteia](https://en.wikipedia.org/wiki/Oresteia)
+- [x] ["The Oresteia"](https://en.wikipedia.org/wiki/Oresteia)
   + [x] ["Agammemnon"](https://en.wikipedia.org/wiki/Oresteia#Agamemnon)
   + [x] ["The Libation Bearers"](https://en.wikipedia.org/wiki/Oresteia#The_Libation_Bearers)
   + [x] ["The Eumenides"](https://en.wikipedia.org/wiki/Oresteia#The_Eumenides)
@@ -42,8 +42,8 @@ In chronological order.
 
 ### [Euripides](https://en.wikipedia.org/wiki/Euripides) (c. 480 BC - 406 BC)
 
-- [x] [Hippolytus](https://en.wikipedia.org/wiki/Hippolytus_%28play%29)
-- [x] [Bacchae](https://en.wikipedia.org/wiki/The_Bacchae)
+- [x] ["Hippolytus"](https://en.wikipedia.org/wiki/Hippolytus_%28play%29)
+- [x] ["Bacchae"](https://en.wikipedia.org/wiki/The_Bacchae)
 
 ### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
 
@@ -107,13 +107,13 @@ In chronological order.
 ### [Plutarch](https://en.wikipedia.org/wiki/Plutarch) (c. 46 - c. 120)
 
 - [x] ["The Lives of the Noble Grecians and Romans"](https://en.wikipedia.org/wiki/Parallel_Lives)
-  + [x] Lycurgus
-  + [x] Numa Pompilius
-  + [x] Lycurgus and Numa Compared
-  + [x] Solon
-  + [x] Alexander
-  + [x] Caesar
-  + [x] Cato the Younger
+  + [x] "Lycurgus"
+  + [x] "Numa Pompilius"
+  + [x] "Lycurgus and Numa Compared"
+  + [x] "Solon"
+  + [x] "Alexander"
+  + [x] "Caesar"
+  + [x] "Cato the Younger"
 
 ### [Epictetus](https://en.wikipedia.org/wiki/Epictetus) (c. 55 - c. 135)
 
@@ -466,7 +466,7 @@ In chronological order.
 
 ### [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche) (1844 - 1900)
 
-- [ ] ["Beyond Good and Evil](https://en.wikipedia.org/wiki/Beyond_Good_and_Evil)
+- [ ] ["Beyond Good and Evil"](https://en.wikipedia.org/wiki/Beyond_Good_and_Evil)
 - [ ] ["On The Genealogy of Morality"](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality)
 
 ### [Henri Poincare](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
@@ -475,12 +475,12 @@ In chronological order.
 
 ### [Sir James George Frazer](https://en.wikipedia.org/wiki/James_George_Frazer) (1854 - 1941)
 
-- [ ] ["Selections from the Golden Bough: chapters IIV, LXVI-LXIX"](https://en.wikipedia.org/wiki/The_Golden_Bough)
+- [ ] [Selections from "the Golden Bough": chapters IIV, LXVI-LXIX](https://en.wikipedia.org/wiki/The_Golden_Bough)
 
 ### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud) (1856 - 1939)
 
 - [ ] "The Origin and Development of PsychoAnalysis"
-- [ ] "Selected Papers on Hysteria (Chapters 1-10)"
+- [ ] "Selected Papers on Hysteria" (Chapters 1-10)
 - [ ] "The Sexual Enlightenment of Children"
 - [ ] "The Future Prospects of Psycho-Analytic Therapy"
 - [ ] "Observations on 'Wild' Psycho-Analysis"
@@ -533,7 +533,7 @@ In chronological order.
 
 ### [Max Weber](https://en.wikipedia.org/wiki/Max_Weber) (1864 - 1920)
 
-- [ ] "Selections from Essays in Sociology"
+- [ ] Selections from "Essays in Sociology"
   + [ ] Part I: Science and Politics
   + [ ] Part II: Power
   + [ ] Part III: Religion
@@ -544,7 +544,7 @@ In chronological order.
 
 ### [Marcel Proust](https://en.wikipedia.org/wiki/Marcel_Proust) (1871 - 1922)
 
-- [ ] ["Swann in Love from Remembrance of Things Past"](https://en.wikipedia.org/wiki/Swann_in_Love_%28novella%29)
+- [ ] ["Swann in Love" from "Remembrance of Things Past"](https://en.wikipedia.org/wiki/Swann_in_Love_%28novella%29)
 
 ### [Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) (1872 - 1970)
 
@@ -582,7 +582,7 @@ In chronological order.
 
 - [ ] "Atomic Theory: The
 - [ ] Descriptions of Nature"
-- [ ] "(selections) Discussion with Einstein on Epistemological Problems in Atomic Physics"
+- [ ] (selections) "Discussion with Einstein on Epistemological Problems in Atomic Physics"
 
 ### [D.H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885-1930)
 
@@ -602,7 +602,7 @@ In chronological order.
 
 ### [Eugene O'Neill](https://en.wikipedia.org/wiki/Eugene_O%27Neill) (1888-1953)
 
-- [ ] [Mourning Becomes Electra](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra)
+- [ ] ["Mourning Becomes Electra"](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra)
 
 ### [Martin Heidegger](https://en.wikipedia.org/wiki/Martin_Heidegger) (1889 - 1976)
 
@@ -626,7 +626,7 @@ In chronological order.
 
 ### [Theodosius Dobzhansky](https://en.wikipedia.org/wiki/Theodosius_Dobzhansky) (1900 - 1975)
 
-- [ ] ["Genetics and the Origin of Species'](https://en.wikipedia.org/wiki/Genetics_and_the_Origin_of_Species)
+- [ ] ["Genetics and the Origin of Species"](https://en.wikipedia.org/wiki/Genetics_and_the_Origin_of_Species)
 
 ### [Werner Heisenberg](https://en.wikipedia.org/wiki/Werner_Heisenberg) (1901 - 1976)
 
