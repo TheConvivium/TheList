@@ -14,74 +14,74 @@ In chronological order.
 
 ### Homer
 
-- [ ] "The Iliad"
-- [ ] "The Odyssey"
+- [x] "The Iliad"
+- [x] "The Odyssey"
 
 ### Aeschylus (523 BC - 456 BC)
 
-- [ ] "Prometheus Bound"
-  + [ ] The Oresteia
-- [ ] "Agammemnon"
-- [ ] "The Libation Bearers"
-- [ ] "The Eumenides"
+- [x] "Prometheus Bound"
+  + [x] The Oresteia
+- [x] "Agammemnon"
+- [x] "The Libation Bearers"
+- [x] "The Eumenides"
 
 ### Euripides (480 BC - 406 BC)
 
-- [ ] Hippolytus
-- [ ] Bacchae
+- [x] Hippolytus
+- [x] Bacchae
 
 ### Sophocles (497 BC - 405 BC)
 
-- [ ] The Theban Plays
-- [ ] "Oedipus the King"
-- [ ] "Oedipus at Colonus"
-- [ ] "Antigone"
+- [x] The Theban Plays
+- [x] "Oedipus the King"
+- [x] "Oedipus at Colonus"
+- [x] "Antigone"
 
 ### Aristophanes (446 BC - 386 BC)
 
-- [ ] "Clouds"
-- [ ] "The Assemblywomen"
-- [ ] "Lysistrata"
+- [x] "Clouds"
+- [x] "The Assemblywomen"
+- [x] "Lysistrata"
 
 ### Plato (427 BC - 347 BC)
 
-- [ ] The Sophists
-  + [ ] "Protagoras"
-  + [ ] "Gorgias"
-  + [ ] "Phaedrus"
-- [ ] The Trial
-  + [ ] "Meno"
-  + [ ] "Euthyphro"
-  + [ ] "The Apology"
-  + [ ] "Crito"
-- [ ] The Soul
-  + [ ] "The Symposium"
-  + [ ] "Phaedo"
-  + [ ] "The Republic"
-- [ ] Dialectic
-  + [ ] "Theaetetus"
-  + [ ] "Sophist"
-  + [ ] "Statesman"
-- [ ] Kosmos
-  + [ ] "Timaeus"
+- [x] The Sophists
+  + [x] "Protagoras"
+  + [x] "Gorgias"
+  + [x] "Phaedrus"
+- [x] The Trial
+  + [x] "Meno"
+  + [x] "Euthyphro"
+  + [x] "The Apology"
+  + [x] "Crito"
+- [x] The Soul
+  + [x] "The Symposium"
+  + [x] "Phaedo"
+  + [x] "The Republic"
+- [x] Dialectic
+  + [x] "Theaetetus"
+  + [x] "Sophist"
+  + [x] "Statesman"
+- [x] Kosmos
+  + [x] "Timaeus"
 
 ### Herodotus (484 BC - 425 BC)
 
-- [ ] "The History"
-  + [ ] Book i-ii
-  + [ ] Book vii-ix
+- [x] "The History"
+  + [x] Book i-ii
+  + [x] Book vii-ix
 
 ### Thucydides (460 BC - 400 BC)
 
-- [ ] "The History of the Peloponnesian War"
-  + [ ] Book i-ii
-  + [ ] Book v
-  + [ ] Book vii-viii
+- [x] "The History of the Peloponnesian War"
+  + [x] Book i-ii
+  + [x] Book v
+  + [x] Book vii-viii
 
 ### Aristotle (384 BC - 322 BC)
 
-- [ ] "Politics"
-- [ ] "Ethics"
+- [x] "Politics"
+- [x] "Ethics"
 - [ ] "Metaphysics"
 - [ ] "Categories"
 - [ ] "De Interpretatione"
@@ -119,7 +119,7 @@ In chronological order.
 
 ### Virgil (70 BC - 19 BC)
 
-- [ ] "Aeneid"
+- [x] "Aeneid"
 
 ### Tacitus (56 - 120)
 
@@ -128,7 +128,7 @@ In chronological order.
 
 ### Saint Augustine of Hippo (354 - 430)
 
-- [ ] "City of God"
+- [x] "City of God"
 - [ ] "Confessions"
 - [ ] "On Christian Doctrine"
 
