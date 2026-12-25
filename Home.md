@@ -27,17 +27,30 @@ In chronological order.
   + [x] ["The Libation Bearers"](https://en.wikipedia.org/wiki/Oresteia#The_Libation_Bearers)
   + [x] ["The Eumenides"](https://en.wikipedia.org/wiki/Oresteia#The_Eumenides)
 
-### [Euripides](https://en.wikipedia.org/wiki/Euripides) (c. 480 BC - 406 BC)
-
-- [x] [Hippolytus](https://en.wikipedia.org/wiki/Hippolytus_%28play%29)
-- [x] [Bacchae](https://en.wikipedia.org/wiki/The_Bacchae)
-
 ### [Sophocles](https://en.wikipedia.org/wiki/Sophocles) (c. 497/496 BC - 406/405 BC)
 
 - [x] [The Theban Plays](https://en.wikipedia.org/wiki/Sophocles#Theban_plays)
 - [x] ["Oedipus the King"](https://en.wikipedia.org/wiki/Oedipus_Rex)
 - [x] ["Oedipus at Colonus"](https://en.wikipedia.org/wiki/Oedipus_at_Colonus)
 - [x] ["Antigone"](https://en.wikipedia.org/wiki/Antigone_%28Sophocles_play%29)
+
+### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (c. 484 BC - c. 425 BC)
+
+- [x] ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
+  + [x] Book i-ii
+  + [x] Book vii-ix
+
+### [Euripides](https://en.wikipedia.org/wiki/Euripides) (c. 480 BC - 406 BC)
+
+- [x] [Hippolytus](https://en.wikipedia.org/wiki/Hippolytus_%28play%29)
+- [x] [Bacchae](https://en.wikipedia.org/wiki/The_Bacchae)
+
+### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
+
+- [x] ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
+  + [x] Book i-ii
+  + [x] Book v
+  + [x] Book vii-viii
 
 ### [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes) (c. 446 BC - c. 386 BC)
 
@@ -67,19 +80,6 @@ In chronological order.
 - [x] Kosmos
   + [x] ["Timaeus"](https://en.wikipedia.org/wiki/Timaeus_%28dialogue%29)
 
-### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (c. 484 BC - c. 425 BC)
-
-- [x] ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
-  + [x] Book i-ii
-  + [x] Book vii-ix
-
-### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
-
-- [x] ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
-  + [x] Book i-ii
-  + [x] Book v
-  + [x] Book vii-viii
-
 ### [Aristotle](https://en.wikipedia.org/wiki/Aristotle) (384 BC - 322 BC)
 
 - [x] ["Politics"](https://en.wikipedia.org/wiki/Politics_%28Aristotle%29)
@@ -94,6 +94,15 @@ In chronological order.
 - [ ] ["Rhetoric"](https://en.wikipedia.org/wiki/Rhetoric_%28Aristotle%29)
 - [ ] ["Poetics"](https://en.wikipedia.org/wiki/Poetics_%28Aristotle%29)
 - [ ] ["Ideas"](https://en.wikipedia.org/wiki/On_Ideas)
+
+### [Cicero](https://en.wikipedia.org/wiki/Cicero) (106 BC - 43 BC)
+
+- [x] ["The Republic"](https://en.wikipedia.org/wiki/De_re_publica)
+- [x] ["The Laws"](https://en.wikipedia.org/wiki/De_Legibus)
+
+### [Virgil](https://en.wikipedia.org/wiki/Virgil) (70 BC - 19 BC)
+
+- [x] ["Aeneid"](https://en.wikipedia.org/wiki/Aeneid)
 
 ### [Plutarch](https://en.wikipedia.org/wiki/Plutarch) (c. 46 - c. 120)
 
@@ -110,23 +119,14 @@ In chronological order.
 
 - [x] ["Discourses"](https://en.wikipedia.org/wiki/Discourses_of_Epictetus)
 
-### [Marcus Aurelius](https://en.wikipedia.org/wiki/Marcus_Aurelius) (121 - 180)
-
-- [x] ["Meditations"](https://en.wikipedia.org/wiki/Meditations)
-
-### [Cicero](https://en.wikipedia.org/wiki/Cicero) (106 BC - 43 BC)
-
-- [x] ["The Republic"](https://en.wikipedia.org/wiki/De_re_publica)
-- [x] ["The Laws"](https://en.wikipedia.org/wiki/De_Legibus)
-
-### [Virgil](https://en.wikipedia.org/wiki/Virgil) (70 BC - 19 BC)
-
-- [x] ["Aeneid"](https://en.wikipedia.org/wiki/Aeneid)
-
 ### [Tacitus](https://en.wikipedia.org/wiki/Tacitus) (c. 56 - c. 120)
 
 - [x] ["The Annals"](https://en.wikipedia.org/wiki/Annals_%28Tacitus%29)
 - [ ] ["The Histories"](https://en.wikipedia.org/wiki/Histories_%28Tacitus%29)
+
+### [Marcus Aurelius](https://en.wikipedia.org/wiki/Marcus_Aurelius) (121 - 180)
+
+- [x] ["Meditations"](https://en.wikipedia.org/wiki/Meditations)
 
 ### [Saint Augustine of Hippo](https://en.wikipedia.org/wiki/Augustine_of_Hippo) (354 - 430)
 
@@ -165,21 +165,13 @@ In chronological order.
 - [ ] ["Canterbury Tales"](https://en.wikipedia.org/wiki/The_Canterbury_Tales)
 - [ ] ["Troilus and Criseyde"](https://en.wikipedia.org/wiki/Troilus_and_Criseyde)
 
-### [Niccolo Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli) (1469 - 1527)
-
-- [ ] ["The Prince"](https://en.wikipedia.org/wiki/The_Prince)
-
-### [John Calvin](https://en.wikipedia.org/wiki/John_Calvin) (1509 - 1564)
-
-- [ ] ["Institutes of the Christian Religion"](https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion)
-
-### [Thomas Hobbe](https://en.wikipedia.org/wiki/Thomas_Hobbes) (1588 - 1679)
-
-- [ ] ["Leviathan"](https://en.wikipedia.org/wiki/Leviathan_%28Hobbes_book%29)
-
 ### [Desiderius Erasmus](https://en.wikipedia.org/wiki/Erasmus) (1466 or 1469 - 1536)
 
 - [ ] ["Praise of Folly"](https://en.wikipedia.org/wiki/In_Praise_of_Folly)
+
+### [Niccolo Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli) (1469 - 1527)
+
+- [ ] ["The Prince"](https://en.wikipedia.org/wiki/The_Prince)
 
 ### [Martin Luther](https://en.wikipedia.org/wiki/Martin_Luther) (1483 - 1546)
 
@@ -189,9 +181,21 @@ In chronological order.
 
 - [ ] ["Gargantua and Pantagruel"](https://en.wikipedia.org/wiki/Gargantua_and_Pantagruel)
 
+### [John Calvin](https://en.wikipedia.org/wiki/John_Calvin) (1509 - 1564)
+
+- [ ] ["Institutes of the Christian Religion"](https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion)
+
 ### [Michel Eyquem De Montaigne](https://en.wikipedia.org/wiki/Michel_de_Montaigne) (1533 - 1592)
 
 - [ ] ["Essays"](https://en.wikipedia.org/wiki/Essays_%28Montaigne%29)
+
+### [William Gilbert](https://en.wikipedia.org/wiki/William_Gilbert_%28physicist%29) (c. 1544 - 1603)
+
+- [ ] ["On the Loadstone and Magnetic Bodies"](https://en.wikipedia.org/wiki/De_Magnete)
+
+### [Miguel de Cervantes](https://en.wikipedia.org/wiki/Miguel_de_Cervantes) (1547-1616)
+
+- [ ] ["The History of Don Quixote de la Mancha"](https://en.wikipedia.org/wiki/Don_Quixote)
 
 ### [Sir Francis Bacon](https://en.wikipedia.org/wiki/Francis_Bacon) (1561-1626)
 
@@ -240,10 +244,6 @@ In chronological order.
 - [ ] ["The Famous History of the Life of King Henry the Eighth"](https://en.wikipedia.org/wiki/Henry_VIII_%28play%29)
 - [ ] ["Sonnets"](https://en.wikipedia.org/wiki/Shakespeare%27s_sonnets)
 
-### [William Gilbert](https://en.wikipedia.org/wiki/William_Gilbert_%28physicist%29) (c. 1544 - 1603)
-
-- [ ] ["On the Loadstone and Magnetic Bodies"](https://en.wikipedia.org/wiki/De_Magnete)
-
 ### [Galileo Galilei](https://en.wikipedia.org/wiki/Galileo_Galilei) (1564 - 1642)
 
 - [ ] ["Concerning the Two New Sciences"](https://en.wikipedia.org/wiki/Two_New_Sciences)
@@ -254,9 +254,9 @@ In chronological order.
 - [ ] "On the Circulation of the Blood"
 - [ ] ["On the Generation of Animals"](https://en.wikipedia.org/wiki/William_Harvey#On_Animal_Generation)
 
-### [Miguel de Cervantes](https://en.wikipedia.org/wiki/Miguel_de_Cervantes) (1547-1616)
+### [Thomas Hobbe](https://en.wikipedia.org/wiki/Thomas_Hobbes) (1588 - 1679)
 
-- [ ] ["The History of Don Quixote de la Mancha"](https://en.wikipedia.org/wiki/Don_Quixote)
+- [ ] ["Leviathan"](https://en.wikipedia.org/wiki/Leviathan_%28Hobbes_book%29)
 
 ### [Rene Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes) (1596 - 1650)
 
@@ -266,22 +266,12 @@ In chronological order.
 - [ ] ["Objections Against the Meditations, and Replies"](https://en.wikipedia.org/wiki/Meditations_on_First_Philosophy#Objections_and_replies)
 - [ ] ["The Geometry"](https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie)
 
-### [Baruch Spinoza](https://en.wikipedia.org/wiki/Baruch_Spinoza) (1632 – 1677)
-
-- [ ] ["Ethics"](https://en.wikipedia.org/wiki/Spinoza%27s_Ethics)
-
 ### [John Milton](https://en.wikipedia.org/wiki/John_Milton) (1608 - 1674)
 
 - [ ] "English Minor Poems"
 - [ ] ["Paradise Lost"](https://en.wikipedia.org/wiki/Paradise_Lost)
 - [ ] ["Samson Agonistes"](https://en.wikipedia.org/wiki/Samson_Agonistes)
 - [ ] ["Areopagitica"](https://en.wikipedia.org/wiki/Areopagitica)
-
-### [Blaise Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal) (1623 - 1662)
-
-- [ ] ["The Provincial Letters"](https://en.wikipedia.org/wiki/Lettres_provinciales)
-- [ ] ["Pensees"](https://en.wikipedia.org/wiki/Pens%C3%A9es)
-- [ ] "Scientific Treatises"
 
 ### [Moliere](https://en.wikipedia.org/wiki/Moli%C3%A8re) (1622 - 1673)
 
@@ -293,6 +283,24 @@ In chronological order.
 - [ ] ["The Would-Be Gentleman"](https://en.wikipedia.org/wiki/Le_Bourgeois_gentilhomme)
 - [ ] ["The Would-Be Invalid"](https://en.wikipedia.org/wiki/The_Imaginary_Invalid)
 
+### [Blaise Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal) (1623 - 1662)
+
+- [ ] ["The Provincial Letters"](https://en.wikipedia.org/wiki/Lettres_provinciales)
+- [ ] ["Pensees"](https://en.wikipedia.org/wiki/Pens%C3%A9es)
+- [ ] "Scientific Treatises"
+
+### [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) (1629 – 1695)
+
+- [ ] ["Treatise on Light"](https://en.wikipedia.org/wiki/Treatise_on_Light)
+
+### [Baruch Spinoza](https://en.wikipedia.org/wiki/Baruch_Spinoza) (1632 – 1677)
+
+- [ ] ["Ethics"](https://en.wikipedia.org/wiki/Spinoza%27s_Ethics)
+
+### [John Locke](https://en.wikipedia.org/wiki/John_Locke) (1632 – 1704)
+- [ ] "[A Letter Concerning Toleration](https://en.wikipedia.org/wiki/A_Letter_Concerning_Toleration) [Concerning Civil Government, Second Essay](https://en.wikipedia.org/wiki/Two_Treatises_of_Government#Second_Treatise)"
+- [ ] ["An Essay Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding)
+
 ### [Jean Racine](https://en.wikipedia.org/wiki/Jean_Racine) (1639 - 1699)
 
 - [ ] ["Berenice"](https://en.wikipedia.org/wiki/B%C3%A9r%C3%A9nice)
@@ -303,37 +311,25 @@ In chronological order.
 - [ ] ["Mathematical Principles of Natural Philosophy"](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
 - [ ] ["Optics"](https://en.wikipedia.org/wiki/Opticks)
 
-### [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) (1629 – 1695)
+### [Jonathan Swift](https://en.wikipedia.org/wiki/Jonathan_Swift) (1667 – 1745)
 
-- [ ] ["Treatise on Light"](https://en.wikipedia.org/wiki/Treatise_on_Light)
-
-### [John Locke](https://en.wikipedia.org/wiki/John_Locke) (1632 – 1704)
-- [ ] "[A Letter Concerning Toleration](https://en.wikipedia.org/wiki/A_Letter_Concerning_Toleration) [Concerning Civil Government, Second Essay](https://en.wikipedia.org/wiki/Two_Treatises_of_Government#Second_Treatise)"
-- [ ] ["An Essay Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding)
+- [ ] ["Gulliver's Travels"](https://en.wikipedia.org/wiki/Gulliver%27s_Travels)
 
 ### [George Berkeley](https://en.wikipedia.org/wiki/George_Berkeley) (1685 – 1753)
 
 - [ ] ["The Principles of Human Knowledge"](https://en.wikipedia.org/wiki/A_Treatise_Concerning_the_Principles_of_Human_Knowledge)
 
-### [David Hume](https://en.wikipedia.org/wiki/David_Hume) (1711 – 1776)
+### [Charles-Louis de Secondat de La Brede et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 – 1755)
 
-- [ ] ["An Enquiry Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Enquiry_Concerning_Human_Understanding)
-
-### [Jonathan Swift](https://en.wikipedia.org/wiki/Jonathan_Swift) (1667 – 1745)
-
-- [ ] ["Gulliver's Travels"](https://en.wikipedia.org/wiki/Gulliver%27s_Travels)
+- [ ] ["The Spirit of Laws"](https://en.wikipedia.org/wiki/The_Spirit_of_Law)
 
 ### [Francois-Marie Voltaire](https://en.wikipedia.org/wiki/Voltaire) (1694 – 1778)
 
 - [ ] ["Candide"](https://en.wikipedia.org/wiki/Candide)
 
-### [Denis Diderot](https://en.wikipedia.org/wiki/Denis_Diderot) (1713 – 1784)
+### [David Hume](https://en.wikipedia.org/wiki/David_Hume) (1711 – 1776)
 
-- [ ] ["Rameau's Nephew"](https://en.wikipedia.org/wiki/Rameau%27s_Nephew)
-
-### [Charles-Louis de Secondat de La Brede et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 – 1755)
-
-- [ ] ["The Spirit of Laws"](https://en.wikipedia.org/wiki/The_Spirit_of_Law)
+- [ ] ["An Enquiry Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Enquiry_Concerning_Human_Understanding)
 
 ### [Jean-Jacques Rousseau](https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau) (1712 – 1778)
 
@@ -341,20 +337,32 @@ In chronological order.
 - [ ] "On Political Economy"
 - [ ] ["The Social Contract"](https://en.wikipedia.org/wiki/The_Social_Contract)
 
+### [Denis Diderot](https://en.wikipedia.org/wiki/Denis_Diderot) (1713 – 1784)
+
+- [ ] ["Rameau's Nephew"](https://en.wikipedia.org/wiki/Rameau%27s_Nephew)
+
 ### [Adam Smith](https://en.wikipedia.org/wiki/Adam_Smith) (1723 – 1790)
 
 - [ ] ["A Theory of Moral Sentiments"](https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments)
 - [ ] ["An Inquiry into the Nature and Causes of the Wealth of Nations"](https://en.wikipedia.org/wiki/The_Wealth_of_Nations)
-
-### [Edward Gibbon](https://en.wikipedia.org/wiki/Edward_Gibbon) (1737 – 1794)
-
-- [ ] ["The Decline and Fall of the Roman Empire"](https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire)
 
 ### [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant) (1724 – 1804)
 
 - [ ] ["The Critique of Pure Reason"](https://en.wikipedia.org/wiki/Critique_of_Pure_Reason)
 - [ ] ["The Critique of Practical Reason"](https://en.wikipedia.org/wiki/Critique_of_Practical_Reason)
 - [ ] ["The Critique of Judgment"](https://en.wikipedia.org/wiki/Critique_of_Judgment)
+
+### [Edward Gibbon](https://en.wikipedia.org/wiki/Edward_Gibbon) (1737 – 1794)
+
+- [ ] ["The Decline and Fall of the Roman Empire"](https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire)
+
+### [James Boswell](https://en.wikipedia.org/wiki/James_Boswell) (1740 - 1795)
+
+- [ ] ["The Life of Samuel Johnson, LLD"](https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson)
+
+### [Antoine Laurent Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier) (1743 - 1794)
+
+- [ ] ["Elements in Chemistry"](https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie)
 
 ### American State Papers
 
@@ -366,75 +374,49 @@ In chronological order.
 
 - [ ] ["The Federalist"](https://en.wikipedia.org/wiki/The_Federalist_Papers)
 
-### [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill) (1806 - 1873)
+### [Johann Wolfgang Von Goethe](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) (1749 - 1832)
 
-- [ ] ["On Liberty"](https://en.wikipedia.org/wiki/On_Liberty)
-- [ ] ["Representative Government"](https://en.wikipedia.org/wiki/Considerations_on_Representative_Government)
-- [ ] ["Utilitarianism"](https://en.wikipedia.org/wiki/Utilitarianism_%28book%29)
-
-### [James Boswell](https://en.wikipedia.org/wiki/James_Boswell) (1740 - 1795)
-
-- [ ] ["The Life of Samuel Johnson, LLD"](https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson)
-
-### [Antoine Laurent Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier) (1743 - 1794)
-
-- [ ] ["Elements in Chemistry"](https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie)
-
-### [Michael Faraday](https://en.wikipedia.org/wiki/Michael_Faraday) (1791 - 1867)
-
-- [ ] "Experimental Researches in Electricity"
+- [ ] ["Faust"](https://en.wikipedia.org/wiki/Goethe%27s_Faust)
 
 ### [Georg Wilhelm Friedrich Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel) (1770-1831)
 
 - [ ] ["The Philosophy of Right"](https://en.wikipedia.org/wiki/Elements_of_the_Philosophy_of_Right)
 - [ ] ["The Philosophy of History"](https://en.wikipedia.org/wiki/Lectures_on_the_Philosophy_of_World_History)
 
-### [Soren Kierkegaard](https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard) (1813 - 1855)
+### [Jane Austen](https://en.wikipedia.org/wiki/Jane_Austen) (1775 - 1817)
 
-- [ ] ["Fear and Trembling"](https://en.wikipedia.org/wiki/Fear_and_Trembling)
+- [ ] ["Emma"](https://en.wikipedia.org/wiki/Emma_%28novel%29)
 
-### [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche) (1844 - 1900)
+### [Michael Faraday](https://en.wikipedia.org/wiki/Michael_Faraday) (1791 - 1867)
 
-- [ ] ["Beyond Good and Evil](https://en.wikipedia.org/wiki/Beyond_Good_and_Evil)
-- [ ] ["On The Genealogy of Morality"](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality)
-
-### [Alexis De Tocqueville](https://en.wikipedia.org/wiki/Alexis_de_Tocqueville) (1805 - 1859)
-
-- [ ] ["Democracy in America"](https://en.wikipedia.org/wiki/Democracy_in_America)
-
-### [Johann Wolfgang Von Goethe](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) (1749 - 1832)
-
-- [ ] ["Faust"](https://en.wikipedia.org/wiki/Goethe%27s_Faust)
+- [ ] "Experimental Researches in Electricity"
 
 ### [Honore De Balzac](https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac) (1799 - 1850)
 
 - [ ] ["Cousin Bette"](https://en.wikipedia.org/wiki/Cousin_Bette)
 
-### [Jane Austen](https://en.wikipedia.org/wiki/Jane_Austen) (1775 - 1817)
+### [Alexis De Tocqueville](https://en.wikipedia.org/wiki/Alexis_de_Tocqueville) (1805 - 1859)
 
-- [ ] ["Emma"](https://en.wikipedia.org/wiki/Emma_%28novel%29)
+- [ ] ["Democracy in America"](https://en.wikipedia.org/wiki/Democracy_in_America)
 
-### [George Eliot](https://en.wikipedia.org/wiki/George_Eliot) (1819 - 1880)
+### [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill) (1806 - 1873)
 
-- [ ] ["Middlemarch"](https://en.wikipedia.org/wiki/Middlemarch)
-
-
-### [Charles Dickens](https://en.wikipedia.org/wiki/Charles_Dickens) (1812 - 1870)
-
-- [ ] ["Little Dorrit"](https://en.wikipedia.org/wiki/Little_Dorrit)
-
-### [Herman Melville](https://en.wikipedia.org/wiki/Herman_Melville) (1819 - 1891)
-
-- [ ] ["Moby Dick"](https://en.wikipedia.org/wiki/Moby-Dick)
-
-### [Mark Twain](https://en.wikipedia.org/wiki/Mark_Twain) (1835 - 1910)
-
-- [ ] ["Adventures of Huckleberry Finn"](https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn)
+- [ ] ["On Liberty"](https://en.wikipedia.org/wiki/On_Liberty)
+- [ ] ["Representative Government"](https://en.wikipedia.org/wiki/Considerations_on_Representative_Government)
+- [ ] ["Utilitarianism"](https://en.wikipedia.org/wiki/Utilitarianism_%28book%29)
 
 ### [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin) (1809 - 1882)
 
 - [ ] ["The Origin of Species By Means of Natural Selection"](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
 - [ ] ["The Descent of Man and Selection in Relation to Sex"](https://en.wikipedia.org/wiki/The_Descent_of_Man,_and_Selection_in_Relation_to_Sex)
+
+### [Charles Dickens](https://en.wikipedia.org/wiki/Charles_Dickens) (1812 - 1870)
+
+- [ ] ["Little Dorrit"](https://en.wikipedia.org/wiki/Little_Dorrit)
+
+### [Soren Kierkegaard](https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard) (1813 - 1855)
+
+- [ ] ["Fear and Trembling"](https://en.wikipedia.org/wiki/Fear_and_Trembling)
 
 ### [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx) (1818 - 1883)
 
@@ -444,13 +426,22 @@ In chronological order.
 
 - [ ] ["Manifesto of the Communist Party"](https://en.wikipedia.org/wiki/The_Communist_Manifesto)
 
-### [Count Leo Tolstoy](https://en.wikipedia.org/wiki/Leo_Tolstoy) (1828 - 1910)
+### [George Eliot](https://en.wikipedia.org/wiki/George_Eliot) (1819 - 1880)
 
-- [ ] ["War and Peace"](https://en.wikipedia.org/wiki/War_and_Peace)
+- [ ] ["Middlemarch"](https://en.wikipedia.org/wiki/Middlemarch)
+
+
+### [Herman Melville](https://en.wikipedia.org/wiki/Herman_Melville) (1819 - 1891)
+
+- [ ] ["Moby Dick"](https://en.wikipedia.org/wiki/Moby-Dick)
 
 ### [Fyodor Mikhailovich Dostoevsky](https://en.wikipedia.org/wiki/Fyodor_Dostoevsky) (1821 - 1881)
 
 - [ ] ["The Brothers Karamazov"](https://en.wikipedia.org/wiki/The_Brothers_Karamazov)
+
+### [Count Leo Tolstoy](https://en.wikipedia.org/wiki/Leo_Tolstoy) (1828 - 1910)
+
+- [ ] ["War and Peace"](https://en.wikipedia.org/wiki/War_and_Peace)
 
 ### [Henrik Ibsen](https://en.wikipedia.org/wiki/Henrik_Ibsen) (1828 - 1906)
 
@@ -459,11 +450,32 @@ In chronological order.
 - [ ] ["Hedda Gabler"](https://en.wikipedia.org/wiki/Hedda_Gabler)
 - [ ] ["The Master Builder"](https://en.wikipedia.org/wiki/The_Master_Builder)
 
+### [Mark Twain](https://en.wikipedia.org/wiki/Mark_Twain) (1835 - 1910)
+
+- [ ] ["Adventures of Huckleberry Finn"](https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn)
+
 ### [William James](https://en.wikipedia.org/wiki/William_James) (1842 - 1910)
 
 - [ ] ["The Principles of Psychology"](https://en.wikipedia.org/wiki/The_Principles_of_Psychology)
 - [ ] "Pragmatism"
 
+
+### [Henry James](https://en.wikipedia.org/wiki/Henry_James) (1843 - 1916)
+
+- [ ] ["The Beast in the Jungle"](https://en.wikipedia.org/wiki/The_Beast_in_the_Jungle)
+
+### [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche) (1844 - 1900)
+
+- [ ] ["Beyond Good and Evil](https://en.wikipedia.org/wiki/Beyond_Good_and_Evil)
+- [ ] ["On The Genealogy of Morality"](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality)
+
+### [Henri Poincare](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
+
+- [ ] ["Science and Hypothesis"](https://en.wikipedia.org/wiki/Science_and_Hypothesis)
+
+### [Sir James George Frazer](https://en.wikipedia.org/wiki/James_George_Frazer) (1854 - 1941)
+
+- [ ] ["Selections from the Golden Bough: chapters IIV, LXVI-LXIX"](https://en.wikipedia.org/wiki/The_Golden_Bough)
 
 ### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud) (1856 - 1939)
 
@@ -486,6 +498,22 @@ In chronological order.
 - [ ] ["Civilization and Its Discontents"](https://en.wikipedia.org/wiki/Civilization_and_Its_Discontents)
 - [ ] "New Introductory Lectures on PsychoAnalysis"
 
+### [Bernard Shaw](https://en.wikipedia.org/wiki/George_Bernard_Shaw) (1856 - 1950)
+
+- [ ] ["Saint Joan"](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29)
+
+### [Thorstein Veblen](https://en.wikipedia.org/wiki/Thorstein_Veblen) (1857 - 1929)
+
+- [ ] ["The Theory of the Leisure Class"](https://en.wikipedia.org/wiki/The_Theory_of_the_Leisure_Class)
+
+### [Joseph Conrad](https://en.wikipedia.org/wiki/Joseph_Conrad) (1857 - 1924)
+
+- [ ] ["Heart of Darkness"](https://en.wikipedia.org/wiki/Heart_of_Darkness)
+
+### [Max Planck](https://en.wikipedia.org/wiki/Max_Planck) (1858 - 1947)
+
+- [ ] "Scientific Autobiography"
+
 ### [Henri Bergson](https://en.wikipedia.org/wiki/Henri_Bergson) (1859 - 1941)
 
 - [ ] ["Introduction to Metaphysics"](https://en.wikipedia.org/wiki/Introduction_to_Metaphysics_%28essay%29)
@@ -494,84 +522,14 @@ In chronological order.
 
 - [ ] ["Experience and Education"](https://en.wikipedia.org/wiki/Experience_and_Education_%28book%29)
 
+### [Anton Chekhov](https://en.wikipedia.org/wiki/Anton_Chekhov) (1860 - 1904)
+
+- [ ] ["Uncle Vanya"](https://en.wikipedia.org/wiki/Uncle_Vanya)
+
 ### [Alfred North Whitehead](https://en.wikipedia.org/wiki/Alfred_North_Whitehead) (1861 - 1947)
 
 - [ ] "Science and the Modern World"
 - [ ] ["Introduction to Mathematics"](https://en.wikipedia.org/wiki/Alfred_North_Whitehead#An_Introduction_to_Mathematics)
-
-### [Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) (1872 - 1970)
-
-- [ ] ["The Problems of Philosophy"](https://en.wikipedia.org/wiki/The_Problems_of_Philosophy)
-
-### [Martin Heidegger](https://en.wikipedia.org/wiki/Martin_Heidegger) (1889 - 1976)
-
-- [ ] ["What is Metaphysics?"](https://en.wikipedia.org/wiki/What_Is_Metaphysics%3F)
-
-### [Ludwig Wittgenstein](https://en.wikipedia.org/wiki/Ludwig_Wittgenstein) (1889 - 1951)
-
-- [ ] ["Philosophical Investigations"](https://en.wikipedia.org/wiki/Philosophical_Investigations)
-
-### [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth) (1886 - 1968)
-
-- [ ] "The Word of God and the Word of Man"
-
-### [Henri Poincare](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
-
-- [ ] ["Science and Hypothesis"](https://en.wikipedia.org/wiki/Science_and_Hypothesis)
-
-### [Max Planck](https://en.wikipedia.org/wiki/Max_Planck) (1858 - 1947)
-
-- [ ] "Scientific Autobiography"
-
-### [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein) (1879 - 1955)
-
-- [ ] ["Relativity: The Special and the General Theory"](https://en.wikipedia.org/wiki/Relativity%3A_The_Special_and_the_General_Theory)
-
-### [Sir Arthur Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington) (1882 - 1944)
-
-- [ ] "The Expanding Universe"
-
-### [Niels Bohr](https://en.wikipedia.org/wiki/Niels_Bohr) (1885 - 1962)
-
-- [ ] "Atomic Theory: The
-- [ ] Descriptions of Nature"
-- [ ] "(selections) Discussion with Einstein on Epistemological Problems in Atomic Physics"
-
-### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877-1947)
-
-- [ ] ["A Mathematician's Apology"](https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology)
-
-### [Werner Heisenberg](https://en.wikipedia.org/wiki/Werner_Heisenberg) (1901 - 1976)
-
-- [ ] "Physics and Philosophy"
-
-### [Erwin Schrodinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) (1887 - 1961)
-
-- [ ] ["What Is Life?"](https://en.wikipedia.org/wiki/What_is_Life%3F_%28Schr%C3%B6dinger%29)
-
-### [Theodosius Dobzhansky](https://en.wikipedia.org/wiki/Theodosius_Dobzhansky) (1900 - 1975)
-
-- [ ] ["Genetics and the Origin of Species'](https://en.wikipedia.org/wiki/Genetics_and_the_Origin_of_Species)
-
-### [C.H. Waddington](https://en.wikipedia.org/wiki/C._H._Waddington) (1905 - 1975)
-
-- [ ] "The Nature of Life"
-
-### [Thorstein Veblen](https://en.wikipedia.org/wiki/Thorstein_Veblen) (1857 - 1929)
-
-- [ ] ["The Theory of the Leisure Class"](https://en.wikipedia.org/wiki/The_Theory_of_the_Leisure_Class)
-
-### [R.H. Tawney](https://en.wikipedia.org/wiki/R._H._Tawney) (1880 - 1962)
-
-- [ ] "The Acquisitive Society"
-
-### [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes) (1883 - 1946)
-
-- [ ] ["General Theory of Employment, Interest and Money"](https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money)
-
-### [Sir James George Frazer](https://en.wikipedia.org/wiki/James_George_Frazer) (1854 - 1941)
-
-- [ ] ["Selections from the Golden Bough: chapters IIV, LXVI-LXIX"](https://en.wikipedia.org/wiki/The_Golden_Bough)
 
 ### [Max Weber](https://en.wikipedia.org/wiki/Max_Weber) (1864 - 1920)
 
@@ -579,34 +537,6 @@ In chronological order.
   + [ ] Part I: Science and Politics
   + [ ] Part II: Power
   + [ ] Part III: Religion
-
-### [Johan Huizinga](https://en.wikipedia.org/wiki/Johan_Huizinga) (1872 - 1945)
-
-- [ ] ["The Waning of the Middle Ages"](https://en.wikipedia.org/wiki/The_Autumn_of_the_Middle_Ages)
-
-### [Claude Levi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss) (1908 - 2009)
-
-- [ ] Selections from "Structural Anthropology", chapters:
-  + [ ] I-VI
-  + [ ] IX-XII
-  + [ ] XV
-  + [ ] XVII
-
-### [Henry James](https://en.wikipedia.org/wiki/Henry_James) (1843 - 1916)
-
-- [ ] ["The Beast in the Jungle"](https://en.wikipedia.org/wiki/The_Beast_in_the_Jungle)
-
-### [Bernard Shaw](https://en.wikipedia.org/wiki/George_Bernard_Shaw) (1856 - 1950)
-
-- [ ] ["Saint Joan"](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29)
-
-### [Joseph Conrad](https://en.wikipedia.org/wiki/Joseph_Conrad) (1857 - 1924)
-
-- [ ] ["Heart of Darkness"](https://en.wikipedia.org/wiki/Heart_of_Darkness)
-
-### [Anton Chekhov](https://en.wikipedia.org/wiki/Anton_Chekhov) (1860 - 1904)
-
-- [ ] ["Uncle Vanya"](https://en.wikipedia.org/wiki/Uncle_Vanya)
 
 ### [Luigi Pirandello](https://en.wikipedia.org/wiki/Luigi_Pirandello) (1867 - 1936)
 
@@ -616,13 +546,55 @@ In chronological order.
 
 - [ ] ["Swann in Love from Remembrance of Things Past"](https://en.wikipedia.org/wiki/Swann_in_Love_%28novella%29)
 
+### [Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) (1872 - 1970)
+
+- [ ] ["The Problems of Philosophy"](https://en.wikipedia.org/wiki/The_Problems_of_Philosophy)
+
+### [Johan Huizinga](https://en.wikipedia.org/wiki/Johan_Huizinga) (1872 - 1945)
+
+- [ ] ["The Waning of the Middle Ages"](https://en.wikipedia.org/wiki/The_Autumn_of_the_Middle_Ages)
+
+### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877-1947)
+
+- [ ] ["A Mathematician's Apology"](https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology)
+
+### [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein) (1879 - 1955)
+
+- [ ] ["Relativity: The Special and the General Theory"](https://en.wikipedia.org/wiki/Relativity%3A_The_Special_and_the_General_Theory)
+
+### [R.H. Tawney](https://en.wikipedia.org/wiki/R._H._Tawney) (1880 - 1962)
+
+- [ ] "The Acquisitive Society"
+
+### [Sir Arthur Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington) (1882 - 1944)
+
+- [ ] "The Expanding Universe"
+
+### [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes) (1883 - 1946)
+
+- [ ] ["General Theory of Employment, Interest and Money"](https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money)
+
 ### [Franz Kafka](https://en.wikipedia.org/wiki/Franz_Kafka) (1883-1924)
 
 - [ ] ["The Metamorphosis"](https://en.wikipedia.org/wiki/The_Metamorphosis)
 
+### [Niels Bohr](https://en.wikipedia.org/wiki/Niels_Bohr) (1885 - 1962)
+
+- [ ] "Atomic Theory: The
+- [ ] Descriptions of Nature"
+- [ ] "(selections) Discussion with Einstein on Epistemological Problems in Atomic Physics"
+
 ### [D.H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885-1930)
 
 - [ ] ["The Prussian Oﬃcer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories)
+
+### [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth) (1886 - 1968)
+
+- [ ] "The Word of God and the Word of Man"
+
+### [Erwin Schrodinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) (1887 - 1961)
+
+- [ ] ["What Is Life?"](https://en.wikipedia.org/wiki/What_is_Life%3F_%28Schr%C3%B6dinger%29)
 
 ### [T.S. Eliot](https://en.wikipedia.org/wiki/T._S._Eliot) (1888-1965)
 
@@ -631,6 +603,14 @@ In chronological order.
 ### [Eugene O'Neill](https://en.wikipedia.org/wiki/Eugene_O%27Neill) (1888-1953)
 
 - [ ] [Mourning Becomes Electra](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra)
+
+### [Martin Heidegger](https://en.wikipedia.org/wiki/Martin_Heidegger) (1889 - 1976)
+
+- [ ] ["What is Metaphysics?"](https://en.wikipedia.org/wiki/What_Is_Metaphysics%3F)
+
+### [Ludwig Wittgenstein](https://en.wikipedia.org/wiki/Ludwig_Wittgenstein) (1889 - 1951)
+
+- [ ] ["Philosophical Investigations"](https://en.wikipedia.org/wiki/Philosophical_Investigations)
 
 ### [William Faulkner](https://en.wikipedia.org/wiki/William_Faulkner) (1897-1962)
 
@@ -644,7 +624,27 @@ In chronological order.
 
 - [ ] ["The Short Happy Life of Francis Macomber"](https://en.wikipedia.org/wiki/The_Short_Happy_Life_of_Francis_Macomber)
 
+### [Theodosius Dobzhansky](https://en.wikipedia.org/wiki/Theodosius_Dobzhansky) (1900 - 1975)
+
+- [ ] ["Genetics and the Origin of Species'](https://en.wikipedia.org/wiki/Genetics_and_the_Origin_of_Species)
+
+### [Werner Heisenberg](https://en.wikipedia.org/wiki/Werner_Heisenberg) (1901 - 1976)
+
+- [ ] "Physics and Philosophy"
+
+### [C.H. Waddington](https://en.wikipedia.org/wiki/C._H._Waddington) (1905 - 1975)
+
+- [ ] "The Nature of Life"
+
 ### [Samuel Beckett](https://en.wikipedia.org/wiki/Samuel_Beckett) (1906-1989)
 
 - [ ] ["Waiting for Godot"](https://en.wikipedia.org/wiki/Waiting_for_Godot)
+
+### [Claude Levi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss) (1908 - 2009)
+
+- [ ] Selections from "Structural Anthropology", chapters:
+  + [ ] I-VI
+  + [ ] IX-XII
+  + [ ] XV
+  + [ ] XVII
 
