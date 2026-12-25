@@ -37,8 +37,8 @@ In chronological order.
 ### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (c. 484 BC - c. 425 BC)
 
 - [x] ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
-  + [x] Book i-ii
-  + [x] Book vii-ix
+  + [x] Book I-II
+  + [x] Book VII-IX
 
 ### [Euripides](https://en.wikipedia.org/wiki/Euripides) (c. 480 BC - 406 BC)
 
@@ -48,9 +48,9 @@ In chronological order.
 ### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
 
 - [x] ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
-  + [x] Book i-ii
-  + [x] Book v
-  + [x] Book vii-viii
+  + [x] Book I-II
+  + [x] Book V
+  + [x] Book VII-VIII
 
 ### [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes) (c. 446 BC - c. 386 BC)
 
