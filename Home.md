@@ -193,11 +193,11 @@ In chronological order.
 
 - [ ] ["On the Loadstone and Magnetic Bodies"](https://en.wikipedia.org/wiki/De_Magnete)
 
-### [Miguel de Cervantes](https://en.wikipedia.org/wiki/Miguel_de_Cervantes) (1547-1616)
+### [Miguel de Cervantes](https://en.wikipedia.org/wiki/Miguel_de_Cervantes) (1547 - 1616)
 
 - [ ] ["The History of Don Quixote de la Mancha"](https://en.wikipedia.org/wiki/Don_Quixote)
 
-### [Sir Francis Bacon](https://en.wikipedia.org/wiki/Francis_Bacon) (1561-1626)
+### [Sir Francis Bacon](https://en.wikipedia.org/wiki/Francis_Bacon) (1561 - 1626)
 
 - [ ] ["Advancement of Learning"](https://en.wikipedia.org/wiki/The_Advancement_of_Learning)
 - [ ] ["Novum Organum"](https://en.wikipedia.org/wiki/Novum_Organum)
@@ -378,7 +378,7 @@ In chronological order.
 
 - [ ] ["Faust"](https://en.wikipedia.org/wiki/Goethe%27s_Faust)
 
-### [Georg Wilhelm Friedrich Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel) (1770-1831)
+### [Georg Wilhelm Friedrich Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel) (1770 - 1831)
 
 - [ ] ["The Philosophy of Right"](https://en.wikipedia.org/wiki/Elements_of_the_Philosophy_of_Right)
 - [ ] ["The Philosophy of History"](https://en.wikipedia.org/wiki/Lectures_on_the_Philosophy_of_World_History)
@@ -554,7 +554,7 @@ In chronological order.
 
 - [ ] ["The Waning of the Middle Ages"](https://en.wikipedia.org/wiki/The_Autumn_of_the_Middle_Ages)
 
-### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877-1947)
+### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877 - 1947)
 
 - [ ] ["A Mathematician's Apology"](https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology)
 
@@ -574,7 +574,7 @@ In chronological order.
 
 - [ ] ["General Theory of Employment, Interest and Money"](https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money)
 
-### [Franz Kafka](https://en.wikipedia.org/wiki/Franz_Kafka) (1883-1924)
+### [Franz Kafka](https://en.wikipedia.org/wiki/Franz_Kafka) (1883 - 1924)
 
 - [ ] ["The Metamorphosis"](https://en.wikipedia.org/wiki/The_Metamorphosis)
 
@@ -584,7 +584,7 @@ In chronological order.
 - [ ] Descriptions of Nature"
 - [ ] (selections) "Discussion with Einstein on Epistemological Problems in Atomic Physics"
 
-### [D.H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885-1930)
+### [D.H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885 - 1930)
 
 - [ ] ["The Prussian Officer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories)
 
@@ -596,11 +596,11 @@ In chronological order.
 
 - [ ] ["What Is Life?"](https://en.wikipedia.org/wiki/What_is_Life%3F_%28Schr%C3%B6dinger%29)
 
-### [T.S. Eliot](https://en.wikipedia.org/wiki/T._S._Eliot) (1888-1965)
+### [T.S. Eliot](https://en.wikipedia.org/wiki/T._S._Eliot) (1888 - 1965)
 
 - [ ] ["The Waste Land"](https://en.wikipedia.org/wiki/The_Waste_Land)
 
-### [Eugene O'Neill](https://en.wikipedia.org/wiki/Eugene_O%27Neill) (1888-1953)
+### [Eugene O'Neill](https://en.wikipedia.org/wiki/Eugene_O%27Neill) (1888 - 1953)
 
 - [ ] ["Mourning Becomes Electra"](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra)
 
@@ -612,11 +612,11 @@ In chronological order.
 
 - [ ] ["Philosophical Investigations"](https://en.wikipedia.org/wiki/Philosophical_Investigations)
 
-### [William Faulkner](https://en.wikipedia.org/wiki/William_Faulkner) (1897-1962)
+### [William Faulkner](https://en.wikipedia.org/wiki/William_Faulkner) (1897 - 1962)
 
 - [ ] ["A Rose for Emily"](https://en.wikipedia.org/wiki/A_Rose_for_Emily)
 
-### [Bertolt Brecht](https://en.wikipedia.org/wiki/Bertolt_Brecht) (1898-1956)
+### [Bertolt Brecht](https://en.wikipedia.org/wiki/Bertolt_Brecht) (1898 - 1956)
 
 - [ ] ["Mother Courage and Her Children"](https://en.wikipedia.org/wiki/Mother_Courage_and_Her_Children)
 
@@ -636,7 +636,7 @@ In chronological order.
 
 - [ ] "The Nature of Life"
 
-### [Samuel Beckett](https://en.wikipedia.org/wiki/Samuel_Beckett) (1906-1989)
+### [Samuel Beckett](https://en.wikipedia.org/wiki/Samuel_Beckett) (1906 - 1989)
 
 - [ ] ["Waiting for Godot"](https://en.wikipedia.org/wiki/Waiting_for_Godot)
 
