@@ -95,27 +95,27 @@ In chronological order.
 
 ### [Plutarch](https://en.wikipedia.org/wiki/Plutarch) (46 - 120)
 
-- [ ] ["The Lives of the Noble Grecians and Romans"](https://en.wikipedia.org/wiki/Parallel_Lives)
-  + [ ] Lycurgus
-  + [ ] Numa Pompilius
-  + [ ] Lycurgus and Numa Compared
-  + [ ] Solon
-  + [ ] Alexander
-  + [ ] Caesar
-  + [ ] Cato the Younger
+- [x] ["The Lives of the Noble Grecians and Romans"](https://en.wikipedia.org/wiki/Parallel_Lives)
+  + [x] Lycurgus
+  + [x] Numa Pompilius
+  + [x] Lycurgus and Numa Compared
+  + [x] Solon
+  + [x] Alexander
+  + [x] Caesar
+  + [x] Cato the Younger
 
 ### [Epictetus](https://en.wikipedia.org/wiki/Epictetus) (55 - 135)
 
-- [ ] ["Discourses"](https://en.wikipedia.org/wiki/Discourses_of_Epictetus)
+- [x] ["Discourses"](https://en.wikipedia.org/wiki/Discourses_of_Epictetus)
 
 ### [Marcus Aurelius](https://en.wikipedia.org/wiki/Marcus_Aurelius) (121 - 180)
 
-- [ ] ["Meditations"](https://en.wikipedia.org/wiki/Meditations)
+- [x] ["Meditations"](https://en.wikipedia.org/wiki/Meditations)
 
 ### [Cicero](https://en.wikipedia.org/wiki/Cicero) (106 BC - 43 BC)
 
-- [ ] ["The Republic"](https://en.wikipedia.org/wiki/De_re_publica)
-- [ ] ["The Laws"](https://en.wikipedia.org/wiki/De_Legibus)
+- [x] ["The Republic"](https://en.wikipedia.org/wiki/De_re_publica)
+- [x] ["The Laws"](https://en.wikipedia.org/wiki/De_Legibus)
 
 ### [Virgil](https://en.wikipedia.org/wiki/Virgil) (70 BC - 19 BC)
 
