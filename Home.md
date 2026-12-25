@@ -2,10 +2,12 @@ The Convivium Reading List
 ==========================
 
 Our reading list is simply the Great Books of the Western World list with most
-of the mathematical and scientific texts excluded and the addition of Mortimer
-J. Adler's book.
+of the mathematical and scientific texts excluded and the addition of
+[Mortimer J. Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)'s book.
 
-**Optional**: How to Read A Book, Mortimer Adler
+**Optional**:
+[How to Read A Book](https://en.wikipedia.org/wiki/How_to_Read_a_Book),
+[Mortimer Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)
 
 By Author
 ---------
