@@ -191,7 +191,7 @@ In chronological order.
 
 - [ ] ["Institutes of the Christian Religion"](https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion)
 
-### [Michel Eyquem De Montaigne](https://en.wikipedia.org/wiki/Michel_de_Montaigne) (1533 - 1592)
+### [Michel Eyquem de Montaigne](https://en.wikipedia.org/wiki/Michel_de_Montaigne) (1533 - 1592)
 
 - [ ] ["Essays"](https://en.wikipedia.org/wiki/Essays_%28Montaigne%29)
 
@@ -260,7 +260,7 @@ In chronological order.
 - [ ] "On the Circulation of the Blood"
 - [ ] ["On the Generation of Animals"](https://en.wikipedia.org/wiki/William_Harvey#On_Animal_Generation)
 
-### [Thomas Hobbe](https://en.wikipedia.org/wiki/Thomas_Hobbes) (1588 - 1679)
+### [Thomas Hobbes](https://en.wikipedia.org/wiki/Thomas_Hobbes) (1588 - 1679)
 
 - [ ] ["Leviathan"](https://en.wikipedia.org/wiki/Leviathan_%28Hobbes_book%29)
 
@@ -325,11 +325,11 @@ In chronological order.
 
 - [ ] ["The Principles of Human Knowledge"](https://en.wikipedia.org/wiki/A_Treatise_Concerning_the_Principles_of_Human_Knowledge)
 
-### [Charles-Louis de Secondat de La Brede et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 - 1755)
+### [Charles-Louis de Secondat, baron de La Brede et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 - 1755)
 
 - [ ] ["The Spirit of Laws"](https://en.wikipedia.org/wiki/The_Spirit_of_Law)
 
-### [Francois-Marie Voltaire](https://en.wikipedia.org/wiki/Voltaire) (1694 - 1778)
+### [Francois-Marie Arouet (Voltaire)](https://en.wikipedia.org/wiki/Voltaire) (1694 - 1778)
 
 - [ ] ["Candide"](https://en.wikipedia.org/wiki/Candide)
 
@@ -366,7 +366,7 @@ In chronological order.
 
 - [ ] ["The Life of Samuel Johnson, LLD"](https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson)
 
-### [Antoine Laurent Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier) (1743 - 1794)
+### [Antoine-Laurent Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier) (1743 - 1794)
 
 - [ ] ["Elements in Chemistry"](https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie)
 
@@ -380,7 +380,7 @@ In chronological order.
 
 - [ ] ["The Federalist"](https://en.wikipedia.org/wiki/The_Federalist_Papers)
 
-### [Johann Wolfgang Von Goethe](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) (1749 - 1832)
+### [Johann Wolfgang von Goethe](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe) (1749 - 1832)
 
 - [ ] ["Faust"](https://en.wikipedia.org/wiki/Goethe%27s_Faust)
 
@@ -397,11 +397,11 @@ In chronological order.
 
 - [ ] "Experimental Researches in Electricity"
 
-### [Honore De Balzac](https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac) (1799 - 1850)
+### [Honore de Balzac](https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac) (1799 - 1850)
 
 - [ ] ["Cousin Bette"](https://en.wikipedia.org/wiki/Cousin_Bette)
 
-### [Alexis De Tocqueville](https://en.wikipedia.org/wiki/Alexis_de_Tocqueville) (1805 - 1859)
+### [Alexis de Tocqueville](https://en.wikipedia.org/wiki/Alexis_de_Tocqueville) (1805 - 1859)
 
 - [ ] ["Democracy in America"](https://en.wikipedia.org/wiki/Democracy_in_America)
 
@@ -598,7 +598,7 @@ In chronological order.
 
 - [ ] "The Word of God and the Word of Man"
 
-### [Erwin Schrodinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) (1887 - 1961)
+### [Erwin Schroedinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) (1887 - 1961)
 
 - [ ] ["What Is Life?"](https://en.wikipedia.org/wiki/What_is_Life%3F_%28Schr%C3%B6dinger%29)
 
