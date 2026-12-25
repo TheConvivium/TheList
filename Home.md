@@ -29,7 +29,7 @@ In chronological order.
 
 ### [Sophocles](https://en.wikipedia.org/wiki/Sophocles) (c. 497/496 BC - 406/405 BC)
 
-- [x] [The Theban Plays](https://en.wikipedia.org/wiki/Sophocles#Theban_plays)
+- [x] ["The Theban Plays"](https://en.wikipedia.org/wiki/Sophocles#Theban_plays)
 - [x] ["Oedipus the King"](https://en.wikipedia.org/wiki/Oedipus_Rex)
 - [x] ["Oedipus at Colonus"](https://en.wikipedia.org/wiki/Oedipus_at_Colonus)
 - [x] ["Antigone"](https://en.wikipedia.org/wiki/Antigone_%28Sophocles_play%29)
