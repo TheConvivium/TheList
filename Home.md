@@ -160,7 +160,7 @@ In chronological order.
 
 - [ ] ["The Divine Comedy"](https://en.wikipedia.org/wiki/Divine_Comedy)
 
-### [Geoﬀrey Chaucer](https://en.wikipedia.org/wiki/Geoffrey_Chaucer) (c. 1343 - 1400)
+### [Geoffrey Chaucer](https://en.wikipedia.org/wiki/Geoffrey_Chaucer) (c. 1343 - 1400)
 
 - [ ] ["Canterbury Tales"](https://en.wikipedia.org/wiki/The_Canterbury_Tales)
 - [ ] ["Troilus and Criseyde"](https://en.wikipedia.org/wiki/Troilus_and_Criseyde)
@@ -277,7 +277,7 @@ In chronological order.
 
 - [ ] ["The School for Wives"](https://en.wikipedia.org/wiki/The_School_for_Wives)
 - [ ] "The Critique of the School for Wives"
-- [ ] ["Tartuﬀ"](https://en.wikipedia.org/wiki/Tartuffe)
+- [ ] ["Tartuff"](https://en.wikipedia.org/wiki/Tartuffe)
 - [ ] ["Don Juan"](https://en.wikipedia.org/wiki/Don_Juan_%28Moli%C3%A8re_play%29)
 - [ ] ["The Miser"](https://en.wikipedia.org/wiki/The_Miser)
 - [ ] ["The Would-Be Gentleman"](https://en.wikipedia.org/wiki/Le_Bourgeois_gentilhomme)
@@ -289,15 +289,15 @@ In chronological order.
 - [ ] ["Pensees"](https://en.wikipedia.org/wiki/Pens%C3%A9es)
 - [ ] "Scientific Treatises"
 
-### [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) (1629 – 1695)
+### [Christiaan Huygens](https://en.wikipedia.org/wiki/Christiaan_Huygens) (1629 - 1695)
 
 - [ ] ["Treatise on Light"](https://en.wikipedia.org/wiki/Treatise_on_Light)
 
-### [Baruch Spinoza](https://en.wikipedia.org/wiki/Baruch_Spinoza) (1632 – 1677)
+### [Baruch Spinoza](https://en.wikipedia.org/wiki/Baruch_Spinoza) (1632 - 1677)
 
 - [ ] ["Ethics"](https://en.wikipedia.org/wiki/Spinoza%27s_Ethics)
 
-### [John Locke](https://en.wikipedia.org/wiki/John_Locke) (1632 – 1704)
+### [John Locke](https://en.wikipedia.org/wiki/John_Locke) (1632 - 1704)
 - [ ] "[A Letter Concerning Toleration](https://en.wikipedia.org/wiki/A_Letter_Concerning_Toleration) [Concerning Civil Government, Second Essay](https://en.wikipedia.org/wiki/Two_Treatises_of_Government#Second_Treatise)"
 - [ ] ["An Essay Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding)
 
@@ -306,53 +306,53 @@ In chronological order.
 - [ ] ["Berenice"](https://en.wikipedia.org/wiki/B%C3%A9r%C3%A9nice)
 - [ ] ["Phaedra"](https://en.wikipedia.org/wiki/Ph%C3%A8dre)
 
-### [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) (1643 – 1727)
+### [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) (1643 - 1727)
 
 - [ ] ["Mathematical Principles of Natural Philosophy"](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
 - [ ] ["Optics"](https://en.wikipedia.org/wiki/Opticks)
 
-### [Jonathan Swift](https://en.wikipedia.org/wiki/Jonathan_Swift) (1667 – 1745)
+### [Jonathan Swift](https://en.wikipedia.org/wiki/Jonathan_Swift) (1667 - 1745)
 
 - [ ] ["Gulliver's Travels"](https://en.wikipedia.org/wiki/Gulliver%27s_Travels)
 
-### [George Berkeley](https://en.wikipedia.org/wiki/George_Berkeley) (1685 – 1753)
+### [George Berkeley](https://en.wikipedia.org/wiki/George_Berkeley) (1685 - 1753)
 
 - [ ] ["The Principles of Human Knowledge"](https://en.wikipedia.org/wiki/A_Treatise_Concerning_the_Principles_of_Human_Knowledge)
 
-### [Charles-Louis de Secondat de La Brede et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 – 1755)
+### [Charles-Louis de Secondat de La Brede et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 - 1755)
 
 - [ ] ["The Spirit of Laws"](https://en.wikipedia.org/wiki/The_Spirit_of_Law)
 
-### [Francois-Marie Voltaire](https://en.wikipedia.org/wiki/Voltaire) (1694 – 1778)
+### [Francois-Marie Voltaire](https://en.wikipedia.org/wiki/Voltaire) (1694 - 1778)
 
 - [ ] ["Candide"](https://en.wikipedia.org/wiki/Candide)
 
-### [David Hume](https://en.wikipedia.org/wiki/David_Hume) (1711 – 1776)
+### [David Hume](https://en.wikipedia.org/wiki/David_Hume) (1711 - 1776)
 
 - [ ] ["An Enquiry Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Enquiry_Concerning_Human_Understanding)
 
-### [Jean-Jacques Rousseau](https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau) (1712 – 1778)
+### [Jean-Jacques Rousseau](https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau) (1712 - 1778)
 
 - [ ] ["On the Origin of Inequality"](https://en.wikipedia.org/wiki/Discourse_on_Inequality)
 - [ ] "On Political Economy"
 - [ ] ["The Social Contract"](https://en.wikipedia.org/wiki/The_Social_Contract)
 
-### [Denis Diderot](https://en.wikipedia.org/wiki/Denis_Diderot) (1713 – 1784)
+### [Denis Diderot](https://en.wikipedia.org/wiki/Denis_Diderot) (1713 - 1784)
 
 - [ ] ["Rameau's Nephew"](https://en.wikipedia.org/wiki/Rameau%27s_Nephew)
 
-### [Adam Smith](https://en.wikipedia.org/wiki/Adam_Smith) (1723 – 1790)
+### [Adam Smith](https://en.wikipedia.org/wiki/Adam_Smith) (1723 - 1790)
 
 - [ ] ["A Theory of Moral Sentiments"](https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments)
 - [ ] ["An Inquiry into the Nature and Causes of the Wealth of Nations"](https://en.wikipedia.org/wiki/The_Wealth_of_Nations)
 
-### [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant) (1724 – 1804)
+### [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant) (1724 - 1804)
 
 - [ ] ["The Critique of Pure Reason"](https://en.wikipedia.org/wiki/Critique_of_Pure_Reason)
 - [ ] ["The Critique of Practical Reason"](https://en.wikipedia.org/wiki/Critique_of_Practical_Reason)
 - [ ] ["The Critique of Judgment"](https://en.wikipedia.org/wiki/Critique_of_Judgment)
 
-### [Edward Gibbon](https://en.wikipedia.org/wiki/Edward_Gibbon) (1737 – 1794)
+### [Edward Gibbon](https://en.wikipedia.org/wiki/Edward_Gibbon) (1737 - 1794)
 
 - [ ] ["The Decline and Fall of the Roman Empire"](https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire)
 
@@ -586,7 +586,7 @@ In chronological order.
 
 ### [D.H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885-1930)
 
-- [ ] ["The Prussian Oﬃcer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories)
+- [ ] ["The Prussian Officer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories)
 
 ### [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth) (1886 - 1968)
 
