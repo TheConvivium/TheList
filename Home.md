@@ -125,7 +125,7 @@ In chronological order.
 
 ### [Tacitus](https://en.wikipedia.org/wiki/Tacitus) (c. 56 - c. 120)
 
-- [ ] ["The Annals"](https://en.wikipedia.org/wiki/Annals_%28Tacitus%29)
+- [x] ["The Annals"](https://en.wikipedia.org/wiki/Annals_%28Tacitus%29)
 - [ ] ["The Histories"](https://en.wikipedia.org/wiki/Histories_%28Tacitus%29)
 
 ### [Saint Augustine of Hippo](https://en.wikipedia.org/wiki/Augustine_of_Hippo) (354 - 430)
