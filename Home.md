@@ -1,1 +1,2 @@
-Welcome to the TheList wiki!
+The Convivium Reading List
+==========================

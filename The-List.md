@@ -1,2 +1,0 @@
-The Convivium Reading List
-==========================
