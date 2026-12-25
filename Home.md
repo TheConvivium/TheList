@@ -14,12 +14,12 @@ By Author
 
 In chronological order.
 
-### [Homer](https://en.wikipedia.org/wiki/Homer)
+### [Homer](https://en.wikipedia.org/wiki/Homer) (fl. c. 750 - 650 BC; lifespan unknown)
 
 - [x] ["The Iliad"](https://en.wikipedia.org/wiki/Iliad)
 - [x] ["The Odyssey"](https://en.wikipedia.org/wiki/Odyssey)
 
-### [Aeschylus](https://en.wikipedia.org/wiki/Aeschylus) (523 BC - 456 BC)
+### [Aeschylus](https://en.wikipedia.org/wiki/Aeschylus) (c. 525/524 BC - c. 456/455 BC)
 
 - [x] ["Prometheus Bound"](https://en.wikipedia.org/wiki/Prometheus_Bound)
 - [x] [The Oresteia](https://en.wikipedia.org/wiki/Oresteia)
@@ -27,25 +27,25 @@ In chronological order.
   + [x] ["The Libation Bearers"](https://en.wikipedia.org/wiki/Oresteia#The_Libation_Bearers)
   + [x] ["The Eumenides"](https://en.wikipedia.org/wiki/Oresteia#The_Eumenides)
 
-### [Euripides](https://en.wikipedia.org/wiki/Euripides) (480 BC - 406 BC)
+### [Euripides](https://en.wikipedia.org/wiki/Euripides) (c. 480 BC - 406 BC)
 
 - [x] [Hippolytus](https://en.wikipedia.org/wiki/Hippolytus_%28play%29)
 - [x] [Bacchae](https://en.wikipedia.org/wiki/The_Bacchae)
 
-### [Sophocles](https://en.wikipedia.org/wiki/Sophocles) (497 BC - 405 BC)
+### [Sophocles](https://en.wikipedia.org/wiki/Sophocles) (c. 497/496 BC - 406/405 BC)
 
 - [x] [The Theban Plays](https://en.wikipedia.org/wiki/Sophocles#Theban_plays)
 - [x] ["Oedipus the King"](https://en.wikipedia.org/wiki/Oedipus_Rex)
 - [x] ["Oedipus at Colonus"](https://en.wikipedia.org/wiki/Oedipus_at_Colonus)
 - [x] ["Antigone"](https://en.wikipedia.org/wiki/Antigone_%28Sophocles_play%29)
 
-### [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes) (446 BC - 386 BC)
+### [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes) (c. 446 BC - c. 386 BC)
 
 - [x] ["Clouds"](https://en.wikipedia.org/wiki/The_Clouds)
 - [x] ["The Assemblywomen"](https://en.wikipedia.org/wiki/Assemblywomen)
 - [x] ["Lysistrata"](https://en.wikipedia.org/wiki/Lysistrata)
 
-### [Plato](https://en.wikipedia.org/wiki/Plato) (427 BC - 347 BC)
+### [Plato](https://en.wikipedia.org/wiki/Plato) (428/427 BC - 348/347 BC)
 
 - [x] The Sophists
   + [x] ["Protagoras"](https://en.wikipedia.org/wiki/Protagoras_%28dialogue%29)
@@ -67,13 +67,13 @@ In chronological order.
 - [x] Kosmos
   + [x] ["Timaeus"](https://en.wikipedia.org/wiki/Timaeus_%28dialogue%29)
 
-### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (484 BC - 425 BC)
+### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (c. 484 BC - c. 425 BC)
 
 - [x] ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
   + [x] Book i-ii
   + [x] Book vii-ix
 
-### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (460 BC - 400 BC)
+### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
 
 - [x] ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
   + [x] Book i-ii
@@ -95,7 +95,7 @@ In chronological order.
 - [ ] ["Poetics"](https://en.wikipedia.org/wiki/Poetics_%28Aristotle%29)
 - [ ] ["Ideas"](https://en.wikipedia.org/wiki/On_Ideas)
 
-### [Plutarch](https://en.wikipedia.org/wiki/Plutarch) (46 - 120)
+### [Plutarch](https://en.wikipedia.org/wiki/Plutarch) (c. 46 - c. 120)
 
 - [x] ["The Lives of the Noble Grecians and Romans"](https://en.wikipedia.org/wiki/Parallel_Lives)
   + [x] Lycurgus
@@ -106,7 +106,7 @@ In chronological order.
   + [x] Caesar
   + [x] Cato the Younger
 
-### [Epictetus](https://en.wikipedia.org/wiki/Epictetus) (55 - 135)
+### [Epictetus](https://en.wikipedia.org/wiki/Epictetus) (c. 55 - c. 135)
 
 - [x] ["Discourses"](https://en.wikipedia.org/wiki/Discourses_of_Epictetus)
 
@@ -123,7 +123,7 @@ In chronological order.
 
 - [x] ["Aeneid"](https://en.wikipedia.org/wiki/Aeneid)
 
-### [Tacitus](https://en.wikipedia.org/wiki/Tacitus) (56 - 120)
+### [Tacitus](https://en.wikipedia.org/wiki/Tacitus) (c. 56 - c. 120)
 
 - [ ] ["The Annals"](https://en.wikipedia.org/wiki/Annals_%28Tacitus%29)
 - [ ] ["The Histories"](https://en.wikipedia.org/wiki/Histories_%28Tacitus%29)
@@ -134,7 +134,7 @@ In chronological order.
 - [ ] ["Confessions"](https://en.wikipedia.org/wiki/Confessions_%28Augustine%29)
 - [ ] ["On Christian Doctrine"](https://en.wikipedia.org/wiki/De_doctrina_Christiana)
 
-### [Saint Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas) (1274 - 1323)
+### [Saint Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas) (c. 1225 - 1274)
 
 - [ ] "Treatise on God"
 - [ ] "Treatise on the Trinity"
@@ -160,7 +160,7 @@ In chronological order.
 
 - [ ] ["The Divine Comedy"](https://en.wikipedia.org/wiki/Divine_Comedy)
 
-### [Geoﬀrey Chaucer](https://en.wikipedia.org/wiki/Geoffrey_Chaucer) (1343 - 1400)
+### [Geoﬀrey Chaucer](https://en.wikipedia.org/wiki/Geoffrey_Chaucer) (c. 1343 - 1400)
 
 - [ ] ["Canterbury Tales"](https://en.wikipedia.org/wiki/The_Canterbury_Tales)
 - [ ] ["Troilus and Criseyde"](https://en.wikipedia.org/wiki/Troilus_and_Criseyde)
@@ -177,7 +177,7 @@ In chronological order.
 
 - [ ] ["Leviathan"](https://en.wikipedia.org/wiki/Leviathan_%28Hobbes_book%29)
 
-### [Desiderius Erasmus](https://en.wikipedia.org/wiki/Erasmus) (1466 - 1536)
+### [Desiderius Erasmus](https://en.wikipedia.org/wiki/Erasmus) (1466 or 1469 - 1536)
 
 - [ ] ["Praise of Folly"](https://en.wikipedia.org/wiki/In_Praise_of_Folly)
 
@@ -185,7 +185,7 @@ In chronological order.
 
 - [ ] Selections (TODO: Which ones?)
 
-### [Francois Rabelais](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais) (1483 - 1553)
+### [Francois Rabelais](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais) (c. 1483 - 1553)
 
 - [ ] ["Gargantua and Pantagruel"](https://en.wikipedia.org/wiki/Gargantua_and_Pantagruel)
 
@@ -240,7 +240,7 @@ In chronological order.
 - [ ] ["The Famous History of the Life of King Henry the Eighth"](https://en.wikipedia.org/wiki/Henry_VIII_%28play%29)
 - [ ] ["Sonnets"](https://en.wikipedia.org/wiki/Shakespeare%27s_sonnets)
 
-### [William Gilbert](https://en.wikipedia.org/wiki/William_Gilbert_%28physicist%29) (1544 - 1603)
+### [William Gilbert](https://en.wikipedia.org/wiki/William_Gilbert_%28physicist%29) (c. 1544 - 1603)
 
 - [ ] ["On the Loadstone and Magnetic Bodies"](https://en.wikipedia.org/wiki/De_Magnete)
 
@@ -298,7 +298,7 @@ In chronological order.
 - [ ] ["Berenice"](https://en.wikipedia.org/wiki/B%C3%A9r%C3%A9nice)
 - [ ] ["Phaedra"](https://en.wikipedia.org/wiki/Ph%C3%A8dre)
 
-### [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) (1642 – 1727)
+### [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) (1643 – 1727)
 
 - [ ] ["Mathematical Principles of Natural Philosophy"](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
 - [ ] ["Optics"](https://en.wikipedia.org/wiki/Opticks)
@@ -311,7 +311,7 @@ In chronological order.
 - [ ] "[A Letter Concerning Toleration](https://en.wikipedia.org/wiki/A_Letter_Concerning_Toleration) [Concerning Civil Government, Second Essay](https://en.wikipedia.org/wiki/Two_Treatises_of_Government#Second_Treatise)"
 - [ ] ["An Essay Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding)
 
-### [George Berkeley](https://en.wikipedia.org/wiki/George_Berkeley) (1685 – 1763)
+### [George Berkeley](https://en.wikipedia.org/wiki/George_Berkeley) (1685 – 1753)
 
 - [ ] ["The Principles of Human Knowledge"](https://en.wikipedia.org/wiki/A_Treatise_Concerning_the_Principles_of_Human_Knowledge)
 
@@ -362,7 +362,7 @@ In chronological order.
 - [ ] ["Articles of Confederation"](https://en.wikipedia.org/wiki/Articles_of_Confederation)
 - [ ] ["The Constitution of the United States of America"](https://en.wikipedia.org/wiki/Constitution_of_the_United_States)
 
-### [Alexander Hamilton](https://en.wikipedia.org/wiki/Alexander_Hamilton), [James Madison](https://en.wikipedia.org/wiki/James_Madison), [John Jay](https://en.wikipedia.org/wiki/John_Jay)
+### [Alexander Hamilton](https://en.wikipedia.org/wiki/Alexander_Hamilton) (1755 or 1757 - 1804), [James Madison](https://en.wikipedia.org/wiki/James_Madison) (1751 - 1836), [John Jay](https://en.wikipedia.org/wiki/John_Jay) (1745 - 1829)
 
 - [ ] ["The Federalist"](https://en.wikipedia.org/wiki/The_Federalist_Papers)
 
@@ -440,7 +440,7 @@ In chronological order.
 
 - [ ] ["Capital"](https://en.wikipedia.org/wiki/Das_Kapital)
 
-### [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx) and [Friedrich Engels](https://en.wikipedia.org/wiki/Friedrich_Engels) (1820 - 1895)
+### [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx) (1818 - 1883) and [Friedrich Engels](https://en.wikipedia.org/wiki/Friedrich_Engels) (1820 - 1895)
 
 - [ ] ["Manifesto of the Communist Party"](https://en.wikipedia.org/wiki/The_Communist_Manifesto)
 
@@ -465,7 +465,7 @@ In chronological order.
 - [ ] "Pragmatism"
 
 
-### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud)
+### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud) (1856 - 1939)
 
 - [ ] "The Origin and Development of PsychoAnalysis"
 - [ ] "Selected Papers on Hysteria (Chapters 1-10)"
@@ -515,7 +515,7 @@ In chronological order.
 
 - [ ] "The Word of God and the Word of Man"
 
-### [Henri Poincare](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1858 - 1912)
+### [Henri Poincare](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
 
 - [ ] ["Science and Hypothesis"](https://en.wikipedia.org/wiki/Science_and_Hypothesis)
 
@@ -537,7 +537,7 @@ In chronological order.
 - [ ] Descriptions of Nature"
 - [ ] "(selections) Discussion with Einstein on Epistemological Problems in Atomic Physics"
 
-### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1887-1947)
+### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877-1947)
 
 - [ ] ["A Mathematician's Apology"](https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology)
 
