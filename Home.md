@@ -175,22 +175,25 @@ In chronological order.
 
 - "Leviathan"
 
+### Desiderius Erasmus (1466 - 1536)
 
-Desiderius Erasmus
-(1466-1536)
 - "Praise of Folly"
-Selections from Martin
-Luther (1483-1546)
-- Francois Rabelais (1483—
-1553) "Gargantua and
-Pantagruel"
-Michel Eyquem De
-Montaigne (1533-1592)
+
+### Martin Luther (1483 - 1546)
+
+- Selections (TODO: Which ones?)
+
+### Francois Rabelais (1483 - 1553)
+
+- "Gargantua and Pantagruel"
+
+### Michel Eyquem De Montaigne (1533 - 1592)
+
 - "Essays"
-Sir Francis Bacon
-(1561-1626)
-- "Advancement of
-Learning"
+
+### Sir Francis Bacon (1561-1626)
+
+- "Advancement of Learning"
 - "Novum Organum"
 - "New Atlantis"
 
