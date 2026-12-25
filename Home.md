@@ -554,7 +554,7 @@ In chronological order.
 
 - [ ] ["The Waning of the Middle Ages"](https://en.wikipedia.org/wiki/The_Autumn_of_the_Middle_Ages)
 
-### [G.H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877 - 1947)
+### [G. H. Hardy](https://en.wikipedia.org/wiki/G._H._Hardy) (1877 - 1947)
 
 - [ ] ["A Mathematician's Apology"](https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology)
 
@@ -562,7 +562,7 @@ In chronological order.
 
 - [ ] ["Relativity: The Special and the General Theory"](https://en.wikipedia.org/wiki/Relativity%3A_The_Special_and_the_General_Theory)
 
-### [R.H. Tawney](https://en.wikipedia.org/wiki/R._H._Tawney) (1880 - 1962)
+### [R. H. Tawney](https://en.wikipedia.org/wiki/R._H._Tawney) (1880 - 1962)
 
 - [ ] "The Acquisitive Society"
 
@@ -584,7 +584,7 @@ In chronological order.
 - [ ] Descriptions of Nature"
 - [ ] (selections) "Discussion with Einstein on Epistemological Problems in Atomic Physics"
 
-### [D.H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885 - 1930)
+### [D. H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885 - 1930)
 
 - [ ] ["The Prussian Officer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories)
 
@@ -596,7 +596,7 @@ In chronological order.
 
 - [ ] ["What Is Life?"](https://en.wikipedia.org/wiki/What_is_Life%3F_%28Schr%C3%B6dinger%29)
 
-### [T.S. Eliot](https://en.wikipedia.org/wiki/T._S._Eliot) (1888 - 1965)
+### [T. S. Eliot](https://en.wikipedia.org/wiki/T._S._Eliot) (1888 - 1965)
 
 - [ ] ["The Waste Land"](https://en.wikipedia.org/wiki/The_Waste_Land)
 
@@ -632,7 +632,7 @@ In chronological order.
 
 - [ ] "Physics and Philosophy"
 
-### [C.H. Waddington](https://en.wikipedia.org/wiki/C._H._Waddington) (1905 - 1975)
+### [C. H. Waddington](https://en.wikipedia.org/wiki/C._H._Waddington) (1905 - 1975)
 
 - [ ] "The Nature of Life"
 
