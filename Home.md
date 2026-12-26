@@ -6,7 +6,7 @@ of the mathematical and scientific texts excluded and the addition of
 [Mortimer J. Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)'s book.
 
 **Optional**:
-["How to Read A Book"](https://en.wikipedia.org/wiki/How_to_Read_a_Book),
+["How to Read a Book"](https://en.wikipedia.org/wiki/How_to_Read_a_Book),
 [Mortimer Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)
 
 By Author
@@ -23,7 +23,7 @@ In chronological order.
 
 - [x] ["Prometheus Bound"](https://en.wikipedia.org/wiki/Prometheus_Bound)
 - [x] ["The Oresteia"](https://en.wikipedia.org/wiki/Oresteia)
-  + [x] ["Agammemnon"](https://en.wikipedia.org/wiki/Oresteia#Agamemnon)
+  + [x] ["Agamemnon"](https://en.wikipedia.org/wiki/Oresteia#Agamemnon)
   + [x] ["The Libation Bearers"](https://en.wikipedia.org/wiki/Oresteia#The_Libation_Bearers)
   + [x] ["The Eumenides"](https://en.wikipedia.org/wiki/Oresteia#The_Eumenides)
 
@@ -217,7 +217,7 @@ In chronological order.
 - [ ] ["The Tragedy of King Richard the Third"](https://en.wikipedia.org/wiki/Richard_III_%28play%29)
 - [ ] ["The Comedy of Errors"](https://en.wikipedia.org/wiki/The_Comedy_of_Errors)
 - [ ] ["Titus Andronicus"](https://en.wikipedia.org/wiki/Titus_Andronicus)
-- [ ] ["The Taming on the Shrew"](https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew)
+- [ ] ["The Taming of the Shrew"](https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew)
 - [ ] ["The Two Gentlemen of Verona"](https://en.wikipedia.org/wiki/The_Two_Gentlemen_of_Verona)
 - [ ] ["Love's Labour's Lost"](https://en.wikipedia.org/wiki/Love%27s_Labour%27s_Lost)
 - [ ] ["Romeo and Juliet"](https://en.wikipedia.org/wiki/Romeo_and_Juliet)
@@ -241,7 +241,7 @@ In chronological order.
 - [ ] ["King Lear"](https://en.wikipedia.org/wiki/King_Lear)
 - [ ] ["Macbeth"](https://en.wikipedia.org/wiki/Macbeth)
 - [ ] ["Antony and Cleopatra"](https://en.wikipedia.org/wiki/Antony_and_Cleopatra)
-- [ ] ["Coroilanus"](https://en.wikipedia.org/wiki/Coriolanus)
+- [ ] ["Coriolanus"](https://en.wikipedia.org/wiki/Coriolanus)
 - [ ] ["Timon of Athens"](https://en.wikipedia.org/wiki/Timon_of_Athens)
 - [ ] ["Pericles, Prince of Tyre"](https://en.wikipedia.org/wiki/Pericles,_Prince_of_Tyre)
 - [ ] ["Cymbeline"](https://en.wikipedia.org/wiki/Cymbeline)
@@ -283,7 +283,7 @@ In chronological order.
 
 - [ ] ["The School for Wives"](https://en.wikipedia.org/wiki/The_School_for_Wives)
 - [ ] "The Critique of the School for Wives"
-- [ ] ["Tartuff"](https://en.wikipedia.org/wiki/Tartuffe)
+- [ ] ["Tartuffe"](https://en.wikipedia.org/wiki/Tartuffe)
 - [ ] ["Don Juan"](https://en.wikipedia.org/wiki/Don_Juan_%28Moli%C3%A8re_play%29)
 - [ ] ["The Miser"](https://en.wikipedia.org/wiki/The_Miser)
 - [ ] ["The Would-Be Gentleman"](https://en.wikipedia.org/wiki/Le_Bourgeois_gentilhomme)
@@ -349,7 +349,7 @@ In chronological order.
 
 ### [Adam Smith](https://en.wikipedia.org/wiki/Adam_Smith) (1723 - 1790)
 
-- [ ] ["A Theory of Moral Sentiments"](https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments)
+- [ ] ["The Theory of Moral Sentiments"](https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments)
 - [ ] ["An Inquiry into the Nature and Causes of the Wealth of Nations"](https://en.wikipedia.org/wiki/The_Wealth_of_Nations)
 
 ### [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant) (1724 - 1804)
@@ -364,11 +364,11 @@ In chronological order.
 
 ### [James Boswell](https://en.wikipedia.org/wiki/James_Boswell) (1740 - 1795)
 
-- [ ] ["The Life of Samuel Johnson, LLD"](https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson)
+- [ ] ["The Life of Samuel Johnson, LL.D."](https://en.wikipedia.org/wiki/Life_of_Samuel_Johnson)
 
 ### [Antoine-Laurent Lavoisier](https://en.wikipedia.org/wiki/Antoine_Lavoisier) (1743 - 1794)
 
-- [ ] ["Elements in Chemistry"](https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie)
+- [ ] ["Elements of Chemistry"](https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%89l%C3%A9mentaire_de_Chimie)
 
 ### American State Papers
 
@@ -485,12 +485,12 @@ In chronological order.
 
 ### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud) (1856 - 1939)
 
-- [ ] "The Origin and Development of PsychoAnalysis"
+- [ ] "The Origin and Development of Psycho-Analysis"
 - [ ] "Selected Papers on Hysteria" (Chapters 1-10)
 - [ ] "The Sexual Enlightenment of Children"
 - [ ] "The Future Prospects of Psycho-Analytic Therapy"
 - [ ] "Observations on 'Wild' Psycho-Analysis"
-- [ ] ["The Interpretations of Dreams"](https://en.wikipedia.org/wiki/The_Interpretation_of_Dreams)
+- [ ] ["The Interpretation of Dreams"](https://en.wikipedia.org/wiki/The_Interpretation_of_Dreams)
 - [ ] ["On Narcissism"](https://en.wikipedia.org/wiki/On_Narcissism)
 - [ ] "Instincts and Their Vicissitudes"
 - [ ] "Repression"
@@ -502,7 +502,7 @@ In chronological order.
 - [ ] "Inhibitions, Symptoms, and Anxiety"
 - [ ] ["Thoughts for the Times on War and Death"](https://en.wikipedia.org/wiki/Thoughts_for_the_Times_on_War_and_Death)
 - [ ] ["Civilization and Its Discontents"](https://en.wikipedia.org/wiki/Civilization_and_Its_Discontents)
-- [ ] "New Introductory Lectures on PsychoAnalysis"
+- [ ] "New Introductory Lectures on Psycho-Analysis"
 
 ### [Bernard Shaw](https://en.wikipedia.org/wiki/George_Bernard_Shaw) (1856 - 1950)
 
