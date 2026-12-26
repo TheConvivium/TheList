@@ -586,9 +586,8 @@ In chronological order.
 
 ### [Niels Bohr](https://en.wikipedia.org/wiki/Niels_Bohr) (1885 - 1962)
 
-- [ ] "Atomic Theory: The
-- [ ] Descriptions of Nature"
-- [ ] (selections) "Discussion with Einstein on Epistemological Problems in Atomic Physics"
+- [ ] Selections from "Atomic Theory and the Description of Nature"
+- [ ] "Discussion with Einstein on Epistemological Problems in Atomic Physics"
 
 ### [D. H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885 - 1930)
 
