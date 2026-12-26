@@ -177,7 +177,7 @@ In chronological order.
 
 - [ ] ["Praise of Folly"](https://en.wikipedia.org/wiki/In_Praise_of_Folly)
 
-### [Niccolò Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli) (1469 - 1527)
+### [Niccol&ograve; Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli) (1469 - 1527)
 
 - [ ] ["The Prince"](https://en.wikipedia.org/wiki/The_Prince)
 
@@ -185,7 +185,7 @@ In chronological order.
 
 - [ ] Selections (TODO: Which ones?)
 
-### [François Rabelais](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais) (c. 1483 - 1553)
+### [Fran&ccedil;ois Rabelais](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais) (c. 1483 - 1553)
 
 - [ ] ["Gargantua and Pantagruel"](https://en.wikipedia.org/wiki/Gargantua_and_Pantagruel) (TODO: Include disputed book 5?)
 
@@ -266,7 +266,7 @@ In chronological order.
 
 - [ ] ["Leviathan"](https://en.wikipedia.org/wiki/Leviathan_%28Hobbes_book%29)
 
-### [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes) (1596 - 1650)
+### [Ren&eacute; Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes) (1596 - 1650)
 
 - [ ] ["Rules for the Direction of the Mind"](https://en.wikipedia.org/wiki/Rules_for_the_Direction_of_the_Mind)
 - [ ] ["Discourse on the Method of Rightly Conducting the Reason"](https://en.wikipedia.org/wiki/Discourse_on_the_Method)
@@ -281,7 +281,7 @@ In chronological order.
 - [ ] ["Samson Agonistes"](https://en.wikipedia.org/wiki/Samson_Agonistes)
 - [ ] ["Areopagitica"](https://en.wikipedia.org/wiki/Areopagitica)
 
-### [Molière](https://en.wikipedia.org/wiki/Moli%C3%A8re) (1622 - 1673)
+### [Moli&egrave;re](https://en.wikipedia.org/wiki/Moli%C3%A8re) (1622 - 1673)
 
 - [ ] ["The School for Wives"](https://en.wikipedia.org/wiki/The_School_for_Wives)
 - [ ] "The Critique of the School for Wives"
@@ -328,11 +328,11 @@ In chronological order.
 
 - [ ] ["The Principles of Human Knowledge"](https://en.wikipedia.org/wiki/A_Treatise_Concerning_the_Principles_of_Human_Knowledge)
 
-### [Charles-Louis de Secondat, baron de La Brède et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 - 1755)
+### [Charles-Louis de Secondat, baron de La Br&egrave;de et de Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (1689 - 1755)
 
 - [ ] ["The Spirit of Laws"](https://en.wikipedia.org/wiki/The_Spirit_of_Law)
 
-### [François-Marie Arouet (Voltaire)](https://en.wikipedia.org/wiki/Voltaire) (1694 - 1778)
+### [Fran&ccedil;ois-Marie Arouet (Voltaire)](https://en.wikipedia.org/wiki/Voltaire) (1694 - 1778)
 
 - [ ] ["Candide"](https://en.wikipedia.org/wiki/Candide)
 
@@ -400,7 +400,7 @@ In chronological order.
 
 - [ ] "Experimental Researches in Electricity"
 
-### [Honoré de Balzac](https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac) (1799 - 1850)
+### [Honor&eacute; de Balzac](https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac) (1799 - 1850)
 
 - [ ] ["Cousin Bette"](https://en.wikipedia.org/wiki/Cousin_Bette)
 
@@ -423,7 +423,7 @@ In chronological order.
 
 - [ ] ["Little Dorrit"](https://en.wikipedia.org/wiki/Little_Dorrit)
 
-### [Søren Kierkegaard](https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard) (1813 - 1855)
+### [S&oslash;ren Kierkegaard](https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard) (1813 - 1855)
 
 - [ ] ["Fear and Trembling"](https://en.wikipedia.org/wiki/Fear_and_Trembling)
 
@@ -478,7 +478,7 @@ In chronological order.
 - [ ] ["Beyond Good and Evil"](https://en.wikipedia.org/wiki/Beyond_Good_and_Evil)
 - [ ] ["On the Genealogy of Morality"](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality)
 
-### [Henri Poincaré](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
+### [Henri Poincar&eacute;](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
 
 - [ ] ["Science and Hypothesis"](https://en.wikipedia.org/wiki/Science_and_Hypothesis)
 
@@ -600,7 +600,7 @@ In chronological order.
 
 - [ ] "The Word of God and the Word of Man"
 
-### [Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) (1887 - 1961)
+### [Erwin Schr&ouml;dinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) (1887 - 1961)
 
 - [ ] ["What Is Life?"](https://en.wikipedia.org/wiki/What_is_Life%3F_%28Schr%C3%B6dinger%29)
 
@@ -648,7 +648,7 @@ In chronological order.
 
 - [ ] ["Waiting for Godot"](https://en.wikipedia.org/wiki/Waiting_for_Godot)
 
-### [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss) (1908 - 2009)
+### [Claude L&eacute;vi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss) (1908 - 2009)
 
 - [ ] Selections from "Structural Anthropology", chapters:
   + [ ] I-VI
