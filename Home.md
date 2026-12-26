@@ -38,8 +38,8 @@ In chronological order.
 ### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (c. 484 BC - c. 425 BC)
 
 - [x] Selections from ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
-  + [x] Book I-II
-  + [x] Book VII-IX
+  + [x] Books I-II
+  + [x] Books VII-IX
 
 ### [Euripides](https://en.wikipedia.org/wiki/Euripides) (c. 480 BC - 406 BC)
 
@@ -49,9 +49,9 @@ In chronological order.
 ### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
 
 - [x] Selections from ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
-  + [x] Book I-II
+  + [x] Books I-II
   + [x] Book V
-  + [x] Book VII-VIII
+  + [x] Books VII-VIII
 
 ### [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes) (c. 446 BC - c. 386 BC)
 
@@ -87,11 +87,11 @@ In chronological order.
 - [x] ["Nicomachean Ethics"](https://en.wikipedia.org/wiki/Nicomachean_Ethics)
 - [ ] ["Metaphysics"](https://en.wikipedia.org/wiki/Metaphysics_%28Aristotle%29)
 - [ ] ["Categories"](https://en.wikipedia.org/wiki/Categories_%28Aristotle%29)
-- [ ] ["De Interpretatione"](https://en.wikipedia.org/wiki/On_Interpretation)
+- [ ] ["De interpretatione"](https://en.wikipedia.org/wiki/On_Interpretation)
 - [ ] ["Prior Analytics"](https://en.wikipedia.org/wiki/Prior_Analytics)
 - [ ] ["Posterior Analytics"](https://en.wikipedia.org/wiki/Posterior_Analytics)
 - [ ] ["Topics"](https://en.wikipedia.org/wiki/Topics_%28Aristotle%29)
-- [ ] ["de Anima"](https://en.wikipedia.org/wiki/On_the_Soul)
+- [ ] ["De anima"](https://en.wikipedia.org/wiki/On_the_Soul)
 - [ ] ["Rhetoric"](https://en.wikipedia.org/wiki/Rhetoric_%28Aristotle%29)
 - [ ] ["Poetics"](https://en.wikipedia.org/wiki/Poetics_%28Aristotle%29)
 - [ ] ["On Ideas"](https://en.wikipedia.org/wiki/On_Ideas) (attributed to Aristotle; survives only in fragments)
@@ -223,7 +223,7 @@ In chronological order.
 - [ ] ["Love's Labour's Lost"](https://en.wikipedia.org/wiki/Love%27s_Labour%27s_Lost)
 - [ ] ["Romeo and Juliet"](https://en.wikipedia.org/wiki/Romeo_and_Juliet)
 - [ ] ["The Tragedy of King Richard the Second"](https://en.wikipedia.org/wiki/Richard_II_%28play%29)
-- [ ] ["A Midsummer-Night's Dream"](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream)
+- [ ] ["A Midsummer Night's Dream"](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream)
 - [ ] ["The Life and Death of King John"](https://en.wikipedia.org/wiki/King_John_%28play%29)
 - [ ] ["The Merchant of Venice"](https://en.wikipedia.org/wiki/The_Merchant_of_Venice)
 - [ ] ["The First Part of King Henry the Fourth"](https://en.wikipedia.org/wiki/Henry_IV,_Part_1)
@@ -317,7 +317,7 @@ In chronological order.
 ### [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton) (1643 - 1727)
 
 - [ ] ["Mathematical Principles of Natural Philosophy"](https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica)
-- [ ] ["Optics"](https://en.wikipedia.org/wiki/Opticks)
+- [ ] ["Opticks"](https://en.wikipedia.org/wiki/Opticks)
 
 ### [Jonathan Swift](https://en.wikipedia.org/wiki/Jonathan_Swift) (1667 - 1745)
 
@@ -415,7 +415,7 @@ In chronological order.
 
 ### [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin) (1809 - 1882)
 
-- [ ] ["The Origin of Species By Means of Natural Selection"](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
+- [ ] ["The Origin of Species by Means of Natural Selection"](https://en.wikipedia.org/wiki/On_the_Origin_of_Species)
 - [ ] ["The Descent of Man and Selection in Relation to Sex"](https://en.wikipedia.org/wiki/The_Descent_of_Man,_and_Selection_in_Relation_to_Sex)
 
 ### [Charles Dickens](https://en.wikipedia.org/wiki/Charles_Dickens) (1812 - 1870)
@@ -441,7 +441,7 @@ In chronological order.
 
 ### [Herman Melville](https://en.wikipedia.org/wiki/Herman_Melville) (1819 - 1891)
 
-- [ ] ["Moby Dick"](https://en.wikipedia.org/wiki/Moby-Dick)
+- [ ] ["Moby-Dick"](https://en.wikipedia.org/wiki/Moby-Dick)
 
 ### [Fyodor Mikhailovich Dostoevsky](https://en.wikipedia.org/wiki/Fyodor_Dostoevsky) (1821 - 1881)
 
@@ -475,7 +475,7 @@ In chronological order.
 ### [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche) (1844 - 1900)
 
 - [ ] ["Beyond Good and Evil"](https://en.wikipedia.org/wiki/Beyond_Good_and_Evil)
-- [ ] ["On The Genealogy of Morality"](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality)
+- [ ] ["On the Genealogy of Morality"](https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality)
 
 ### [Henri Poincare](https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9) (1854 - 1912)
 
@@ -488,7 +488,7 @@ In chronological order.
 ### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud) (1856 - 1939)
 
 - [ ] "The Origin and Development of Psycho-Analysis"
-- [ ] "Selected Papers on Hysteria" (Chapters 1-10)
+- [ ] "Selected Papers on Hysteria" (Chapters I-X)
 - [ ] "The Sexual Enlightenment of Children"
 - [ ] "The Future Prospects of Psycho-Analytic Therapy"
 - [ ] "Observations on 'Wild' Psycho-Analysis"
@@ -613,7 +613,7 @@ In chronological order.
 
 ### [Martin Heidegger](https://en.wikipedia.org/wiki/Martin_Heidegger) (1889 - 1976)
 
-- [ ] ["What is Metaphysics?"](https://en.wikipedia.org/wiki/What_Is_Metaphysics%3F)
+- [ ] ["What Is Metaphysics?"](https://en.wikipedia.org/wiki/What_Is_Metaphysics%3F)
 
 ### [Ludwig Wittgenstein](https://en.wikipedia.org/wiki/Ludwig_Wittgenstein) (1889 - 1951)
 
