@@ -94,7 +94,7 @@ In chronological order.
 - [ ] ["de Anima"](https://en.wikipedia.org/wiki/On_the_Soul)
 - [ ] ["Rhetoric"](https://en.wikipedia.org/wiki/Rhetoric_%28Aristotle%29)
 - [ ] ["Poetics"](https://en.wikipedia.org/wiki/Poetics_%28Aristotle%29)
-- [ ] ["Ideas"](https://en.wikipedia.org/wiki/On_Ideas)
+- [ ] ["On Ideas"](https://en.wikipedia.org/wiki/On_Ideas) (attributed to Aristotle; survives only in fragments)
 
 ### [Cicero](https://en.wikipedia.org/wiki/Cicero) (106 BC - 43 BC)
 
@@ -186,11 +186,11 @@ In chronological order.
 
 ### [Francois Rabelais](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Rabelais) (c. 1483 - 1553)
 
-- [ ] ["Gargantua and Pantagruel"](https://en.wikipedia.org/wiki/Gargantua_and_Pantagruel)
+- [ ] ["Gargantua and Pantagruel"](https://en.wikipedia.org/wiki/Gargantua_and_Pantagruel) (TODO: Include disputed book 5?)
 
 ### [John Calvin](https://en.wikipedia.org/wiki/John_Calvin) (1509 - 1564)
 
-- [ ] ["Institutes of the Christian Religion"](https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion)
+- [ ] Selections from ["Institutes of the Christian Religion"](https://en.wikipedia.org/wiki/Institutes_of_the_Christian_Religion) (TODO: Which ones?)
 
 ### [Michel Eyquem de Montaigne](https://en.wikipedia.org/wiki/Michel_de_Montaigne) (1533 - 1592)
 
@@ -305,7 +305,8 @@ In chronological order.
 - [ ] ["Ethics"](https://en.wikipedia.org/wiki/Spinoza%27s_Ethics)
 
 ### [John Locke](https://en.wikipedia.org/wiki/John_Locke) (1632 - 1704)
-- [ ] "[A Letter Concerning Toleration](https://en.wikipedia.org/wiki/A_Letter_Concerning_Toleration) [Concerning Civil Government, Second Essay](https://en.wikipedia.org/wiki/Two_Treatises_of_Government#Second_Treatise)"
+- [ ] ["A Letter Concerning Toleration"](https://en.wikipedia.org/wiki/A_Letter_Concerning_Toleration)
+- [ ] ["Second Treatise of Government"](https://en.wikipedia.org/wiki/Two_Treatises_of_Government#Second_Treatise)
 - [ ] ["An Essay Concerning Human Understanding"](https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding)
 
 ### [Jean Racine](https://en.wikipedia.org/wiki/Jean_Racine) (1639 - 1699)
@@ -427,7 +428,7 @@ In chronological order.
 
 ### [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx) (1818 - 1883)
 
-- [ ] ["Capital"](https://en.wikipedia.org/wiki/Das_Kapital)
+- [ ] ["Capital"](https://en.wikipedia.org/wiki/Das_Kapital) (TODO: Whole thing or selections?)
 
 ### [Karl Marx](https://en.wikipedia.org/wiki/Karl_Marx) (1818 - 1883) and [Friedrich Engels](https://en.wikipedia.org/wiki/Friedrich_Engels) (1820 - 1895)
 
@@ -519,7 +520,7 @@ In chronological order.
 
 ### [Max Planck](https://en.wikipedia.org/wiki/Max_Planck) (1858 - 1947)
 
-- [ ] "Scientific Autobiography"
+- [ ] "Scientific Autobiography and Other Papers"
 
 ### [Henri Bergson](https://en.wikipedia.org/wiki/Henri_Bergson) (1859 - 1941)
 
@@ -541,9 +542,9 @@ In chronological order.
 ### [Max Weber](https://en.wikipedia.org/wiki/Max_Weber) (1864 - 1920)
 
 - [ ] Selections from "Essays in Sociology"
-  + [ ] Part I: Science and Politics
-  + [ ] Part II: Power
-  + [ ] Part III: Religion
+  + [ ] Part I: Science and Politics (TODO: Which chapter?)
+  + [ ] Part II: Power (TODO: Which chapters?)
+  + [ ] Part III: Religion (TODO: Which chapters?)
 
 ### [Luigi Pirandello](https://en.wikipedia.org/wiki/Luigi_Pirandello) (1867 - 1936)
 
@@ -592,7 +593,7 @@ In chronological order.
 
 ### [D. H. Lawrence](https://en.wikipedia.org/wiki/D._H._Lawrence) (1885 - 1930)
 
-- [ ] ["The Prussian Officer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories)
+- [ ] ["The Prussian Officer"](https://en.wikipedia.org/wiki/The_Prussian_Officer_and_Other_Stories) (TODO: Whole thing or selections?)
 
 ### [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth) (1886 - 1968)
 
