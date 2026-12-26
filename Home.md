@@ -30,14 +30,14 @@ In chronological order.
 
 ### [Sophocles](https://en.wikipedia.org/wiki/Sophocles) (c. 497/496 BC - 406/405 BC)
 
-- [x] ["The Theban Plays"](https://en.wikipedia.org/wiki/Sophocles#Theban_plays)
-- [x] ["Oedipus the King"](https://en.wikipedia.org/wiki/Oedipus_Rex)
-- [x] ["Oedipus at Colonus"](https://en.wikipedia.org/wiki/Oedipus_at_Colonus)
-- [x] ["Antigone"](https://en.wikipedia.org/wiki/Antigone_%28Sophocles_play%29)
+- [x] [The Theban Plays](https://en.wikipedia.org/wiki/Sophocles#Theban_plays)
+  + [x] ["Oedipus the King"](https://en.wikipedia.org/wiki/Oedipus_Rex)
+  + [x] ["Oedipus at Colonus"](https://en.wikipedia.org/wiki/Oedipus_at_Colonus)
+  + [x] ["Antigone"](https://en.wikipedia.org/wiki/Antigone_%28Sophocles_play%29)
 
 ### [Herodotus](https://en.wikipedia.org/wiki/Herodotus) (c. 484 BC - c. 425 BC)
 
-- [x] ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
+- [x] Selections from ["The History"](https://en.wikipedia.org/wiki/Histories_%28Herodotus%29)
   + [x] Book I-II
   + [x] Book VII-IX
 
@@ -48,7 +48,7 @@ In chronological order.
 
 ### [Thucydides](https://en.wikipedia.org/wiki/Thucydides) (c. 460 BC - c. 400 BC)
 
-- [x] ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
+- [x] Selections from ["The History of the Peloponnesian War"](https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War)
   + [x] Book I-II
   + [x] Book V
   + [x] Book VII-VIII
@@ -107,7 +107,7 @@ In chronological order.
 
 ### [Plutarch](https://en.wikipedia.org/wiki/Plutarch) (c. 46 - c. 120)
 
-- [x] ["The Lives of the Noble Grecians and Romans"](https://en.wikipedia.org/wiki/Parallel_Lives)
+- [x] Selections from ["The Lives of the Noble Grecians and Romans"](https://en.wikipedia.org/wiki/Parallel_Lives)
   + [x] "Lycurgus"
   + [x] "Numa Pompilius"
   + [x] "Lycurgus and Numa Compared"
