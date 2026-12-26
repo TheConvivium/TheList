@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Render a page (default: Home.md next to this repo root) to PDF with Pandoc + WeasyPrint.
+# Render a page (default input: Home.md at the repo root) to TheList.pdf with Pandoc + WeasyPrint.
 #
 # Usage: scripts/render-pdf.sh [input.md] [output.pdf]
 #
@@ -11,7 +11,7 @@ set -euo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 ROOT=$(dirname "$HERE")
 SRC=${1:-$ROOT/Home.md}
-OUT=${2:-$ROOT/Home.pdf}
+OUT=${2:-$ROOT/TheList.pdf}
 CSS="$HERE/print.css"
 
 PANDOC=${PANDOC:-$(command -v pandoc || true)}
