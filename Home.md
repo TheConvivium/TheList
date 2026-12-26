@@ -482,7 +482,7 @@ In chronological order.
 
 ### [Sir James George Frazer](https://en.wikipedia.org/wiki/James_George_Frazer) (1854 - 1941)
 
-- [ ] [Selections from "The Golden Bough": chapters I-IV, LXVI-LXIX](https://en.wikipedia.org/wiki/The_Golden_Bough) (TODO: verify whether chapter LXVIII is intended)
+- [ ] [Selections from "The Golden Bough": chapters I-IV, LXVI-LXIX](https://en.wikipedia.org/wiki/The_Golden_Bough) (TODO: verify chapter selections)
 
 ### [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud) (1856 - 1939)
 
