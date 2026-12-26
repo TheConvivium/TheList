@@ -3,12 +3,13 @@ The Convivium Reading List
 
 Our reading list is based on the second (1990) edition of Great Books of the
 Western World, with selected omissions (including most mathematical and
-scientific texts) and additional readings, including the optional book by
-[Mortimer J. Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler).
+scientific texts) and additional readings.
 
 **Optional**:
 ["How to Read a Book"](https://en.wikipedia.org/wiki/How_to_Read_a_Book),
-[Mortimer Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler)
+[Mortimer J. Adler](https://en.wikipedia.org/wiki/Mortimer_J._Adler) (1940);
+the revised 1972 edition is co-authored with
+[Charles Van Doren](https://en.wikipedia.org/wiki/Charles_Van_Doren).
 
 By Author
 ---------
